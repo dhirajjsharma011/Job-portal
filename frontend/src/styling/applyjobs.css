@@ -1,0 +1,484 @@
+/* ============================================
+   APPLY ALL JOBS - MAIN CONTAINER
+   ============================================ */
+
+.ajb-main-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+  min-height: calc(100vh - 80px);
+  background: linear-gradient(145deg, #f8faff 100%, #eef2f9 10%);
+}
+
+/* ============================================
+   HEADER SECTION
+   ============================================ */
+
+.ajb-header-section {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 20px 0;
+}
+
+.ajb-header-section h1 {
+  font-size: 34px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.5px;
+  margin-bottom: 8px;
+}
+
+.ajb-header-section h1::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin: 10px auto 0;
+  background: linear-gradient(90deg, #4f46e5, #7c3aed);
+  border-radius: 4px;
+}
+
+.ajb-subtitle {
+  font-size: 16px;
+  color: #64748b;
+  margin-top: 4px;
+}
+
+/* ============================================
+   EMPTY STATE
+   ============================================ */
+
+.ajb-empty-state {
+  text-align: center;
+  padding: 80px 20px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 24px;
+  border: 2px dashed #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.ajb-empty-icon {
+  color: #cbd5e1;
+}
+
+.ajb-empty-state p {
+  font-size: 16px;
+  font-weight: 500;
+  color: #475569;
+  margin: 0;
+}
+
+/* ============================================
+   JOBS GRID
+   ============================================ */
+
+.ajb-jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+/* ============================================
+   JOB CARD - PREMIUM GLASS DESIGN
+   ============================================ */
+
+.ajb-job-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.04), 0 2px 8px rgba(0, 0, 0, 0.02);
+  padding: 22px 24px 20px;
+  transition: all 0.35s ease;
+  cursor: default;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Premium gradient line on top */
+.ajb-job-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #4f46e5, #7c3aed, #a78bfa);
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.ajb-job-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 48px rgba(79, 70, 229, 0.10), 0 4px 16px rgba(0, 0, 0, 0.04);
+  border-color: rgba(79, 70, 229, 0.12);
+}
+
+.ajb-job-card:hover::before {
+  opacity: 1;
+}
+
+/* ============================================
+   CARD TOP - ICON + TITLE
+   ============================================ */
+
+.ajb-card-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.ajb-icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(79, 70, 229, 0.10), rgba(124, 58, 237, 0.10));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+
+.ajb-job-card:hover .ajb-icon-box {
+  background: linear-gradient(135deg, rgba(79, 70, 229, 0.18), rgba(124, 58, 237, 0.18));
+  transform: scale(1.04);
+}
+
+.ajb-icon-box svg {
+  color: #4f46e5;
+}
+
+.ajb-title-block {
+  flex: 1;
+  min-width: 0;
+}
+
+.ajb-title-block h2 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.ajb-company-name {
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 500;
+  margin: 2px 0 0;
+}
+
+/* ============================================
+   CARD DETAILS - LOCATION + SALARY
+   ============================================ */
+
+.ajb-card-details {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+  padding: 10px 0;
+  border-top: 1px solid #f1f5f9;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.ajb-detail-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #475569;
+  font-weight: 500;
+}
+
+.ajb-detail-item svg {
+  color: #94a3b8;
+  flex-shrink: 0;
+}
+
+/* Salary Highlight - Green Tag */
+.ajb-salary-highlight {
+  background: linear-gradient(135deg, #d1fae5, #a7f3d0);
+  padding: 2px 12px;
+  border-radius: 50px;
+  color: #065f46;
+  font-weight: 700;
+  border: 1px solid #6ee7b7;
+}
+
+.ajb-salary-highlight svg {
+  color: #059669;
+}
+
+/* ============================================
+   DESCRIPTION
+   ============================================ */
+
+.ajb-card-description {
+  margin-bottom: 16px;
+}
+
+.ajb-desc-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.ajb-desc-title svg {
+  color: #4f46e5;
+}
+
+.ajb-card-description p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #475569;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ============================================
+   CARD FOOTER - STATUS + DETAILS LINK
+   ============================================ */
+
+.ajb-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 14px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.ajb-status-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #059669;
+  background: #ecfdf5;
+  padding: 4px 14px;
+  border-radius: 50px;
+  border: 1px solid #a7f3d0;
+}
+
+.ajb-pulse-dot {
+  color: #10b981;
+  animation: pulse-dot 1.8s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.4;
+    transform: scale(0.7);
+  }
+}
+
+.ajb-footer-right {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+
+.ajb-footer-right:hover {
+  background: rgba(79, 70, 229, 0.06);
+  gap: 10px;
+}
+
+.ajb-view-detail-txt {
+  font-size: 12px;
+  font-weight: 600;
+  color: #4f46e5;
+}
+
+.ajb-footer-right svg {
+  color: #4f46e5;
+  transition: transform 0.3s ease;
+}
+
+.ajb-footer-right:hover svg {
+  transform: translateX(3px);
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+/* ---- Tablets ---- */
+@media (max-width: 900px) {
+  .ajb-main-container {
+    padding: 24px 16px 40px;
+  }
+
+  .ajb-header-section h1 {
+    font-size: 28px;
+  }
+
+  .ajb-jobs-grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 18px;
+  }
+
+  .ajb-job-card {
+    padding: 18px 20px;
+  }
+}
+
+/* ---- Mobile ---- */
+@media (max-width: 600px) {
+  .ajb-main-container {
+    padding: 16px 12px 32px;
+  }
+
+  .ajb-header-section {
+    margin-bottom: 28px;
+  }
+
+  .ajb-header-section h1 {
+    font-size: 24px;
+  }
+
+  .ajb-subtitle {
+    font-size: 14px;
+  }
+
+  .ajb-jobs-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .ajb-job-card {
+    padding: 16px 16px 14px;
+    border-radius: 16px;
+  }
+
+  .ajb-icon-box {
+    width: 40px;
+    height: 40px;
+  }
+
+  .ajb-icon-box svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .ajb-title-block h2 {
+    font-size: 15px;
+  }
+
+  .ajb-company-name {
+    font-size: 12px;
+  }
+
+  .ajb-card-details {
+    gap: 10px;
+    padding: 8px 0;
+  }
+
+  .ajb-detail-item {
+    font-size: 12px;
+  }
+
+  .ajb-salary-highlight {
+    padding: 1px 10px;
+    font-size: 12px;
+  }
+
+  .ajb-card-description p {
+    font-size: 12px;
+  }
+
+  .ajb-status-live {
+    font-size: 11px;
+    padding: 3px 12px;
+  }
+
+  .ajb-view-detail-txt {
+    font-size: 11px;
+  }
+
+  .ajb-empty-state {
+    padding: 50px 16px;
+  }
+
+  .ajb-empty-state p {
+    font-size: 14px;
+  }
+}
+
+/* ---- Very Small Phones ---- */
+@media (max-width: 400px) {
+  .ajb-header-section h1 {
+    font-size: 20px;
+  }
+
+  .ajb-header-section h1::after {
+    width: 40px;
+    height: 3px;
+  }
+
+  .ajb-job-card {
+    padding: 14px 12px 12px;
+  }
+
+  .ajb-card-top {
+    gap: 10px;
+  }
+
+  .ajb-icon-box {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+  }
+
+  .ajb-title-block h2 {
+    font-size: 14px;
+  }
+
+  .ajb-card-details {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .ajb-salary-highlight {
+    align-self: flex-start;
+  }
+
+  .ajb-card-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .ajb-footer-right {
+    padding: 2px 4px;
+  }
+}

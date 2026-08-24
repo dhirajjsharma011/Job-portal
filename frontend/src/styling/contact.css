@@ -1,0 +1,129 @@
+.contact-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  color: #334155;
+  line-height: 1.6;
+}
+
+/* Header styling */
+.contact-header {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.contact-title {
+  font-size: 36px;
+  color: #1e293b;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.contact-subtitle {
+  font-size: 17px;
+  color: #64748b;
+}
+
+.contact-divider {
+  border: 0;
+  height: 1px;
+  background: #cbd5e1;
+  margin: 40px 0;
+}
+
+/* 2x2 Grid for Desktop */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+  gap: 30px;
+}
+
+/* Card Styling */
+.contact-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.2s ease-in-out;
+}
+
+.contact-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  border-color: #cbd5e1;
+}
+
+/* Icons */
+.contact-icon {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.contact-card h3 {
+  font-size: 20px;
+  color: #1e293b;
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.contact-text {
+  font-size: 14.5px;
+  color: #64748b;
+  margin-bottom: 20px;
+  flex-grow: 1; /* Aligns meta info at the bottom evenly */
+}
+
+/* Bottom Bold Details inside Card */
+.contact-info-meta {
+  background: #f8fafc;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 3px solid #3b82f6; /* Portal Blue Accent */
+}
+
+.contact-info-meta p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #334155;
+}
+
+.contact-info-meta strong {
+  color: #1e293b;
+}
+
+/* Tip Box at bottom */
+.contact-footer-note {
+  margin-top: 50px;
+  background-color: #eff6ff;
+  border: 1px solid #bfdbfe;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.contact-footer-note p {
+  margin: 0;
+  font-size: 15px;
+  color: #1e3a8a;
+}
+
+/* Responsive Breakpoint for Mobile Screens */
+@media (max-width: 600px) {
+  .contact-grid {
+    grid-template-columns: 1fr; /* Mobile me full width cards ho jayenge */
+  }
+
+  .contact-title {
+    font-size: 28px;
+  }
+  
+  .contact-card {
+    padding: 20px;
+  }
+}

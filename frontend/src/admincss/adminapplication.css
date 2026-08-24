@@ -1,0 +1,335 @@
+/* =========================
+   MAIN PANEL
+========================= */
+.aap-master-panel {
+  min-height: 100vh;
+  padding: 30px;
+  background: linear-gradient(135deg, #f4f7fc, #e9eef8);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.aap-card-structure {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   HEADER
+========================= */
+.aap-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 25px 30px;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: white;
+}
+
+.aap-header-icon-container {
+  width: 55px;
+  height: 55px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.aap-header-text-group {
+  flex: 1;
+}
+
+.aap-header-text-group h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.aap-header-text-group p {
+  margin-top: 4px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.aap-metric-pill {
+  background: rgba(255,255,255,0.15);
+  padding: 10px 18px;
+  border-radius: 50px;
+  font-weight: 600;
+  backdrop-filter: blur(8px);
+}
+
+/* =========================
+   TABLE
+========================= */
+.aap-responsive-overflow {
+  overflow-x: auto;
+}
+
+.aap-data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.aap-data-table thead {
+  background: #f8fafc;
+}
+
+.aap-data-table th {
+  padding: 18px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 700;
+  color: #475569;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.aap-data-table td {
+  padding: 18px;
+  border-bottom: 1px solid #eef2f7;
+  color: #334155;
+}
+
+.aap-data-table tbody tr {
+  transition: all 0.3s ease;
+}
+
+.aap-data-table tbody tr:hover {
+  background: #f8fafc;
+  transform: scale(1.003);
+}
+
+.aap-cell-identity strong {
+  color: #111827;
+  font-size: 15px;
+}
+
+/* =========================
+   META INFO
+========================= */
+.aap-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.aap-highlight-position {
+  font-weight: 600;
+  color: #2563eb;
+}
+
+/* =========================
+   STATUS BADGES
+========================= */
+.aap-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.aap-badge-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.status-pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-pending .aap-badge-dot {
+  background: #f59e0b;
+}
+
+.status-accepted {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-accepted .aap-badge-dot {
+  background: #22c55e;
+}
+
+.status-rejected {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.status-rejected .aap-badge-dot {
+  background: #ef4444;
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+.aap-action-flex-cluster {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.aap-btn-action {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-action-approve {
+  background: #22c55e;
+  color: white;
+}
+
+.btn-action-approve:hover:not(:disabled) {
+  background: #16a34a;
+  transform: translateY(-2px);
+}
+
+.btn-action-reject {
+  background: #ef4444;
+  color: white;
+}
+
+.btn-action-reject:hover:not(:disabled) {
+  background: #dc2626;
+  transform: translateY(-2px);
+}
+
+.aap-btn-action:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* =========================
+   LOADING
+========================= */
+.aap-loading-state {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.aap-loading-spinner {
+  width: 55px;
+  height: 55px;
+  border: 5px solid #e2e8f0;
+  border-top: 5px solid #2563eb;
+  border-radius: 50%;
+  margin: auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+.aap-empty-state {
+  text-align: center;
+  padding: 80px 20px;
+  color: #64748b;
+}
+
+.aap-empty-state h3 {
+  margin-top: 15px;
+  color: #1e293b;
+}
+
+/* =========================
+   TOAST
+========================= */
+.aap-toast {
+  position: fixed;
+  top: 25px;
+  right: 25px;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+  border-radius: 12px;
+  color: white;
+  font-weight: 600;
+  animation: slideIn 0.4s ease;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.aap-toast-success {
+  background: #22c55e;
+}
+
+.aap-toast-critical {
+  background: #ef4444;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(120px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* =========================
+   ROW COLORS
+========================= */
+.aap-row-status-accepted {
+  border-left: 4px solid #22c55e;
+}
+
+.aap-row-status-rejected {
+  border-left: 4px solid #ef4444;
+}
+
+.aap-row-status-pending {
+  border-left: 4px solid #f59e0b;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .aap-master-panel {
+    padding: 15px;
+  }
+
+  .aap-card-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .aap-metric-pill {
+    margin-top: 10px;
+  }
+
+  .aap-btn-action span {
+    display: none;
+  }
+
+  .aap-btn-action {
+    padding: 10px;
+  }
+}

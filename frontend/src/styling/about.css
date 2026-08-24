@@ -1,0 +1,111 @@
+/* Color Variables & Root Styling */
+:root {
+  --primary-brand: #2563eb;       /* Professional Modern Blue */
+  --text-dark: #0f172a;           /* Deep Slate for main headers */
+  --text-medium: #334155;         /* Medium Slate for content readability */
+  --text-muted: #64748b;          /* Cool Grey for subtitles/labels */
+  --bg-light: #f8fafc;            /* Subtle page background */
+  --accent-pill: #eff6ff;         /* Soft blue tint for the badge */
+  --border-subtle: #e2e8f0;       /* Fine lines for clean separation */
+  --max-width-content: 720px;
+}
+
+/* Main Container Layout */
+.public-page-container {
+  min-height: calc(100vh - 70px); /* Adjust based on your Nav height */
+  background-color: var(--bg-light);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  padding: 80px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Hero Section (Header Area) */
+.public-page-hero {
+  text-align: center;
+  max-width: var(--max-width-content);
+  width: 100%;
+  margin-bottom: 48px;
+}
+
+/* "About Us" Small Badge/Pill */
+.public-page-hero > span {
+  display: inline-block;
+  background-color: var(--accent-pill);
+  color: var(--primary-brand);
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 6px 16px;
+  border-radius: 100px;
+  margin-bottom: 20px;
+}
+
+/* Main Heading (Title) */
+.public-page-hero h1 {
+  font-size: 38px;
+  font-weight: 800;
+  color: var(--text-dark);
+  line-height: 1.2;
+  margin: 0 0 16px 0;
+  letter-spacing: -0.02em;
+}
+
+/* Subtitle */
+.public-page-hero p {
+  font-size: 18px;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Content Body Section */
+.public-page-content {
+  background-color: #ffffff;
+  max-width: var(--max-width-content);
+  width: 100%;
+  padding: 40px;
+  border-radius: 16px;
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.02), 0 2px 4px -2px rgb(0 0 0 / 0.02);
+}
+
+/* Main Paragraph Styling */
+.public-page-content p {
+  font-size: 16px;
+  color: var(--text-medium);
+  line-height: 1.75;
+  margin: 0;
+  white-space: pre-line; /* Handle newline characters seamlessly if content comes from database */
+}
+
+/* --- Responsive Layout for Mobile Devices --- */
+@media (max-width: 640px) {
+  .public-page-container {
+    padding: 48px 16px;
+  }
+
+  .public-page-hero {
+    margin-bottom: 32px;
+  }
+
+  .public-page-hero h1 {
+    font-size: 28px; /* Slightly smaller text for mobile readability */
+  }
+
+  .public-page-hero p {
+    font-size: 16px;
+  }
+
+  .public-page-content {
+    padding: 24px; /* Reduced internal spacing on smaller screens */
+    border-radius: 12px;
+  }
+  
+  .public-page-content p {
+    font-size: 15px;
+  }
+}

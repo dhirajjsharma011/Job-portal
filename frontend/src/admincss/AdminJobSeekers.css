@@ -1,0 +1,59 @@
+/* Minimal & Cute Table Styling */
+.admin-table-container {
+  padding: 15px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  margin: 15px;
+  font-family: sans-serif;
+  margin-left: 290px;
+}
+
+.admin-table-container h2 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.admin-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px; /* Chota font size */
+}
+
+.admin-data-table th {
+  background: #f4f4f4;
+  padding: 10px;
+  border-bottom: 2px solid #ddd;
+  text-align: left;
+}
+
+.admin-data-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.admin-data-table tr:hover {
+  background: #fafafa; /* Nanha sa hover effect */
+}
+
+.btn-view {
+  background-color: #0d6efd;
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-view:hover {
+  background-color: #0b5ed7;
+}
+
+/* Response message styling */
+p {
+  font-style: italic;
+  color: #888;
+  text-align: center;
+}

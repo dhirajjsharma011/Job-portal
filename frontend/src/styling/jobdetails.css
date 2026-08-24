@@ -1,0 +1,410 @@
+/* ============================================
+   JOB DETAILS - MAIN WRAPPER
+   ============================================ */
+
+.jd-page-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(145deg, #f8faff 0%, #eef2f9 100%);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  padding-bottom: 40px;
+}
+
+/* ============================================
+   CARD CONTAINER
+   ============================================ */
+
+.jd-card-container {
+  max-width: 1100px;
+  margin: 32px auto 0;
+  padding: 0 24px;
+}
+
+/* ============================================
+   TITLE
+   ============================================ */
+
+.jd-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 24px;
+  letter-spacing: -0.3px;
+  position: relative;
+  display: inline-block;
+}
+
+.jd-title::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 4px;
+  margin-top: 6px;
+  background: linear-gradient(90deg, #4f46e5, #7c3aed);
+  border-radius: 4px;
+}
+
+/* ============================================
+   TABLE - PREMIUM DESIGN
+   ============================================ */
+
+.jd-details-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05), 0 2px 8px rgba(0, 0, 0, 0.02);
+  overflow: hidden;
+}
+
+/* ============================================
+   TABLE HEADER
+   ============================================ */
+
+.jd-details-table thead tr {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+}
+
+.jd-details-table thead th {
+  padding: 16px 20px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+  border-bottom: none;
+}
+
+.jd-details-table thead th:first-child {
+  border-radius: 20px 0 0 0;
+}
+
+.jd-details-table thead th:last-child {
+  border-radius: 0 20px 0 0;
+}
+
+/* ============================================
+   TABLE BODY
+   ============================================ */
+
+.jd-details-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.jd-details-table tbody tr:hover {
+  background: rgba(79, 70, 229, 0.03);
+}
+
+.jd-details-table tbody tr:nth-child(even) {
+  background: rgba(241, 245, 249, 0.4);
+}
+
+.jd-details-table tbody tr:nth-child(even):hover {
+  background: rgba(79, 70, 229, 0.05);
+}
+
+/* ---- Table Cells ---- */
+.jd-details-table td {
+  padding: 14px 20px;
+  font-size: 14px;
+  color: #1e293b;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+
+.jd-details-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.jd-details-table tbody tr:last-child td:first-child {
+  border-radius: 0 0 0 20px;
+}
+
+.jd-details-table tbody tr:last-child td:last-child {
+  border-radius: 0 0 20px 0;
+}
+
+/* ---- Label Cells ---- */
+.jd-label {
+  font-weight: 600;
+  color: #0f172a;
+  background: rgba(241, 245, 249, 0.5);
+  width: 18%;
+  white-space: nowrap;
+}
+
+/* ---- Value Cells ---- */
+.jd-value {
+  color: #1e293b;
+  font-weight: 500;
+  word-break: break-word;
+}
+
+/* ---- Description Cell (Full Width) ---- */
+.jd-desc {
+  color: #475569;
+  font-weight: 400;
+  line-height: 1.6;
+  max-width: 0;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+/* ============================================
+   JOB TYPE BADGE
+   ============================================ */
+
+.jd-badge {
+  display: inline-block;
+  padding: 4px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+  color: #1e40af;
+  text-transform: capitalize;
+  border: 1px solid #93c5fd;
+}
+
+/* Job Type variations - Different colors for different types */
+.jd-badge[data-type="full-time"],
+.jd-badge:contains("Full Time") {
+  background: linear-gradient(135deg, #d1fae5, #a7f3d0);
+  color: #065f46;
+  border-color: #6ee7b7;
+}
+
+.jd-badge[data-type="part-time"],
+.jd-badge:contains("Part Time") {
+  background: linear-gradient(135deg, #fef3c7, #fcd34d);
+  color: #92400e;
+  border-color: #f59e0b;
+}
+
+.jd-badge[data-type="remote"],
+.jd-badge:contains("Remote") {
+  background: linear-gradient(135deg, #ede9fe, #c4b5fd);
+  color: #5b21b6;
+  border-color: #a78bfa;
+}
+
+.jd-badge[data-type="contract"],
+.jd-badge:contains("Contract") {
+  background: linear-gradient(135deg, #fce7f3, #f9a8d4);
+  color: #831843;
+  border-color: #f472b6;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+/* ---- Tablets ---- */
+@media (max-width: 900px) {
+  .jd-card-container {
+    margin: 24px auto 0;
+    padding: 0 16px;
+  }
+
+  .jd-title {
+    font-size: 22px;
+  }
+
+  .jd-details-table thead th {
+    padding: 12px 16px;
+    font-size: 11px;
+  }
+
+  .jd-details-table td {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+}
+
+/* ---- Mobile ---- */
+@media (max-width: 768px) {
+  .jd-card-container {
+    margin: 16px auto 0;
+    padding: 0 12px;
+  }
+
+  .jd-title {
+    font-size: 20px;
+    margin-bottom: 16px;
+  }
+
+  .jd-title::after {
+    width: 40px;
+    height: 3px;
+  }
+
+  /* Convert table to card layout on mobile */
+  .jd-details-table {
+    border-radius: 16px;
+    display: block;
+  }
+
+  .jd-details-table thead {
+    display: none;
+  }
+
+  .jd-details-table tbody {
+    display: block;
+  }
+
+  .jd-details-table tbody tr {
+    display: block;
+    padding: 12px 16px;
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  .jd-details-table tbody tr:last-child {
+    border-bottom: none;
+  }
+
+  .jd-details-table tbody tr:nth-child(even) {
+    background: rgba(241, 245, 249, 0.3);
+  }
+
+  .jd-details-table tbody tr:hover {
+    background: rgba(79, 70, 229, 0.04);
+  }
+
+  .jd-details-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: none;
+    font-size: 13px;
+    width: 100%;
+  }
+
+  .jd-details-table td:last-child {
+    border-bottom: none;
+  }
+
+  .jd-label {
+    width: auto;
+    background: none;
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748b;
+    padding: 0;
+    flex-shrink: 0;
+    margin-right: 12px;
+  }
+
+  .jd-value {
+    text-align: right;
+    font-weight: 500;
+    word-break: break-word;
+    flex: 1;
+  }
+
+  .jd-desc {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .jd-desc .jd-label {
+    margin-right: 0;
+  }
+
+  .jd-badge {
+    font-size: 11px;
+    padding: 3px 10px;
+  }
+
+  /* Fix border radius on mobile */
+  .jd-details-table tbody tr:last-child td:first-child {
+    border-radius: 0;
+  }
+
+  .jd-details-table tbody tr:last-child td:last-child {
+    border-radius: 0;
+  }
+
+  .jd-details-table tbody tr:last-child {
+    border-radius: 0 0 16px 16px;
+  }
+
+  .jd-details-table tbody tr:first-child {
+    border-radius: 16px 16px 0 0;
+  }
+}
+
+/* ---- Very Small Phones ---- */
+@media (max-width: 480px) {
+  .jd-card-container {
+    padding: 0 8px;
+  }
+
+  .jd-title {
+    font-size: 18px;
+  }
+
+  .jd-details-table tbody tr {
+    padding: 10px 12px;
+  }
+
+  .jd-details-table td {
+    padding: 6px 0;
+    font-size: 12px;
+    flex-wrap: wrap;
+  }
+
+  .jd-label {
+    font-size: 11px;
+    min-width: 80px;
+  }
+
+  .jd-value {
+    font-size: 12px;
+  }
+
+  .jd-badge {
+    font-size: 10px;
+    padding: 2px 8px;
+  }
+
+  .jd-desc {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+
+  .jd-desc .jd-label {
+    margin-right: 0;
+  }
+}
+
+/* ---- Extra Small ---- */
+@media (max-width: 360px) {
+  .jd-details-table tbody tr {
+    padding: 8px 10px;
+  }
+
+  .jd-details-table td {
+    font-size: 11px;
+    padding: 4px 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+
+  .jd-label {
+    font-size: 10px;
+    min-width: auto;
+  }
+
+  .jd-value {
+    text-align: left;
+    width: 100%;
+  }
+}

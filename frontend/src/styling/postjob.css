@@ -1,0 +1,372 @@
+/* ============================================
+   POST JOB - COMPLETE STYLING
+   ============================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.postjob-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f8faff 0%, #f0f4ff 50%, #eef2f9 100%);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  padding-bottom: 40px;
+}
+
+/* ============================================
+   HEADER
+   ============================================ */
+
+.postjob-header {
+  max-width: 900px;
+  margin: 28px auto 0;
+  padding: 0 24px;
+}
+
+.postjob-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.5px;
+  position: relative;
+  display: inline-block;
+}
+
+.postjob-header h1::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 4px;
+  margin-top: 6px;
+  background: linear-gradient(90deg, #4f46e5, #7c3aed);
+  border-radius: 4px;
+}
+
+/* ============================================
+   CONTAINER
+   ============================================ */
+
+.postjob-container {
+  max-width: 900px;
+  margin: 20px auto 0;
+  padding: 0 24px;
+}
+
+/* ============================================
+   ALERT MESSAGES
+   ============================================ */
+
+.form-alert {
+  padding: 14px 20px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  animation: slideDown 0.4s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.alert-success {
+  background: #ecfdf5;
+  color: #065f46;
+  border-left: 4px solid #10b981;
+}
+
+.alert-error {
+  background: #fef2f2;
+  color: #991b1b;
+  border-left: 4px solid #ef4444;
+}
+
+/* ============================================
+   FORM - PREMIUM GLASS CARD
+   ============================================ */
+
+.postjob-form {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.06), 0 8px 24px rgba(0, 0, 0, 0.03);
+  padding: 36px 40px 32px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Premium gradient top border */
+.postjob-form::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #4f46e5, #7c3aed, #a78bfa);
+}
+
+/* ============================================
+   FORM ROWS
+   ============================================ */
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 20px;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+/* ============================================
+   FORM GROUPS
+   ============================================ */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.form-group label::before {
+  content: '';
+  display: inline-block;
+  width: 3px;
+  height: 14px;
+  background: linear-gradient(180deg, #4f46e5, #7c3aed);
+  border-radius: 2px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-family: inherit;
+  background: rgba(255, 255, 255, 0.8);
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  color: #0f172a;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #4f46e5;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.08);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #94a3b8;
+  font-weight: 400;
+}
+
+.form-group select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2394a3b8' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  cursor: pointer;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+  border-radius: 12px;
+}
+
+/* ============================================
+   SUBMIT BUTTON
+   ============================================ */
+
+.submit-btn {
+  width: 100%;
+  padding: 14px 32px;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: inherit;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: #ffffff;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 24px rgba(79, 70, 229, 0.25);
+  margin-top: 8px;
+  letter-spacing: 0.3px;
+}
+
+.submit-btn:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 36px rgba(79, 70, 229, 0.35);
+}
+
+.submit-btn:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 0 4px 20px rgba(79, 70, 229, 0.2);
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+/* ---- Tablets ---- */
+@media (max-width: 900px) {
+  .postjob-header {
+    margin-top: 20px;
+  }
+
+  .postjob-header h1 {
+    font-size: 24px;
+  }
+
+  .postjob-form {
+    padding: 28px 28px 24px;
+    border-radius: 20px;
+  }
+
+  .form-row {
+    gap: 18px;
+    margin-bottom: 16px;
+  }
+}
+
+/* ---- Mobile ---- */
+@media (max-width: 768px) {
+  .postjob-header {
+    margin-top: 16px;
+    padding: 0 16px;
+  }
+
+  .postjob-header h1 {
+    font-size: 20px;
+  }
+
+  .postjob-container {
+    padding: 0 16px;
+    margin-top: 14px;
+  }
+
+  .postjob-form {
+    padding: 20px 18px 18px;
+    border-radius: 16px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+
+  .full-width {
+    grid-column: 1;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 10px 14px;
+    font-size: 13px;
+    border-radius: 10px;
+  }
+
+  .form-group label {
+    font-size: 12px;
+  }
+
+  .form-group textarea {
+    min-height: 100px;
+  }
+
+  .submit-btn {
+    font-size: 14px;
+    padding: 12px 24px;
+    border-radius: 12px;
+  }
+
+  .form-alert {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .postjob-form::before {
+    height: 3px;
+  }
+}
+
+/* ---- Very Small Phones ---- */
+@media (max-width: 480px) {
+  .postjob-header h1 {
+    font-size: 18px;
+  }
+
+  .postjob-form {
+    padding: 16px 12px 14px;
+    border-radius: 14px;
+  }
+
+  .form-row {
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+
+  .form-group label {
+    font-size: 11px;
+  }
+
+  .form-group textarea {
+    min-height: 80px;
+  }
+
+  .submit-btn {
+    font-size: 13px;
+    padding: 10px 18px;
+    border-radius: 10px;
+  }
+
+  .form-alert {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+}

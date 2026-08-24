@@ -1,0 +1,389 @@
+/* ============================================
+   EDIT PROFILE - MAIN WRAPPER
+   ============================================ */
+
+.edt-form-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+  background: linear-gradient(145deg, #f0f4ff 0%, #e8edf8 100%);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* ============================================
+   FORM CARD - PREMIUM GLASS DESIGN
+   ============================================ */
+
+.edt-form-card {
+  max-width: 560px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.06), 0 8px 32px rgba(0, 0, 0, 0.03);
+  padding: 36px 40px 40px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Premium gradient top border */
+.edt-form-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #4f46e5, #7c3aed, #a78bfa);
+}
+
+/* ============================================
+   HEADER SECTION
+   ============================================ */
+
+.edt-form-header {
+  text-align: center;
+  margin-bottom: 32px;
+  position: relative;
+}
+
+.edt-back-btn {
+  position: absolute;
+  left: 0;
+  top: 4px;
+  background: rgba(79, 70, 229, 0.08);
+  border: none;
+  border-radius: 10px;
+  padding: 8px;
+  cursor: pointer;
+  color: #4f46e5;
+  transition: all 0.25s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edt-back-btn:hover {
+  background: rgba(79, 70, 229, 0.15);
+  transform: translateX(-3px);
+}
+
+.edt-header-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.edt-main-icon {
+  color: #4f46e5;
+  background: rgba(79, 70, 229, 0.10);
+  padding: 10px;
+  border-radius: 14px;
+}
+
+.edt-header-title h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+  letter-spacing: -0.3px;
+}
+
+.edt-subtitle {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0;
+}
+
+/* ============================================
+   FORM ELEMENTS
+   ============================================ */
+
+.edt-elite-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ---- Form Group ---- */
+.edt-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.edt-form-group label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.edt-form-group label svg {
+  color: #4f46e5;
+  flex-shrink: 0;
+}
+
+/* ---- Input Wrapper ---- */
+.edt-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.edt-input-wrapper input {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 15px;
+  font-family: inherit;
+  background: rgba(255, 255, 255, 0.8);
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  color: #0f172a;
+  outline: none;
+}
+
+.edt-input-wrapper input:focus {
+  border-color: #4f46e5;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.10);
+}
+
+.edt-input-wrapper input::placeholder {
+  color: #94a3b8;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+.edt-input-wrapper input:disabled {
+  background: #f1f5f9;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* ============================================
+   FORM ACTIONS - BUTTONS
+   ============================================ */
+
+.edt-form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.edt-cancel-btn {
+  flex: 1;
+  padding: 12px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: inherit;
+  background: #f1f5f9;
+  color: #475569;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.edt-cancel-btn:hover {
+  background: #e2e8f0;
+  transform: translateY(-2px);
+}
+
+.edt-save-btn {
+  flex: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 24px;
+  font-size: 15px;
+  font-weight: 700;
+  font-family: inherit;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(79, 70, 229, 0.25);
+}
+
+.edt-save-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 32px rgba(79, 70, 229, 0.35);
+}
+
+.edt-save-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 16px rgba(79, 70, 229, 0.2);
+}
+
+.edt-save-btn svg {
+  flex-shrink: 0;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+/* ---- Tablets ---- */
+@media (max-width: 768px) {
+  .edt-form-wrapper {
+    padding: 24px 16px;
+  }
+
+  .edt-form-card {
+    padding: 28px 24px 32px;
+    border-radius: 24px;
+  }
+
+  .edt-header-title h2 {
+    font-size: 21px;
+  }
+
+  .edt-main-icon {
+    padding: 8px;
+  }
+
+  .edt-main-icon svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .edt-back-btn {
+    padding: 6px;
+  }
+
+  .edt-input-wrapper input {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+
+  .edt-form-actions {
+    flex-direction: column;
+  }
+
+  .edt-save-btn {
+    flex: unset;
+    width: 100%;
+  }
+
+  .edt-cancel-btn {
+    flex: unset;
+    width: 100%;
+  }
+}
+
+/* ---- Mobile ---- */
+@media (max-width: 480px) {
+  .edt-form-wrapper {
+    padding: 16px 12px;
+  }
+
+  .edt-form-card {
+    padding: 20px 16px 24px;
+    border-radius: 20px;
+  }
+
+  .edt-header-title {
+    gap: 8px;
+  }
+
+  .edt-header-title h2 {
+    font-size: 18px;
+  }
+
+  .edt-subtitle {
+    font-size: 13px;
+  }
+
+  .edt-back-btn {
+    position: static;
+    margin-bottom: 12px;
+    width: 100%;
+    justify-content: center;
+    padding: 8px;
+    background: rgba(79, 70, 229, 0.06);
+  }
+
+  .edt-back-btn:hover {
+    transform: none;
+  }
+
+  .edt-main-icon {
+    padding: 6px;
+  }
+
+  .edt-main-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .edt-form-group label {
+    font-size: 12px;
+  }
+
+  .edt-input-wrapper input {
+    padding: 10px 12px;
+    font-size: 13px;
+    border-radius: 10px;
+  }
+
+  .edt-input-wrapper input::placeholder {
+    font-size: 13px;
+  }
+
+  .edt-save-btn {
+    font-size: 14px;
+    padding: 10px 16px;
+  }
+
+  .edt-cancel-btn {
+    font-size: 14px;
+    padding: 10px 16px;
+  }
+
+  .edt-form-actions {
+    gap: 8px;
+  }
+}
+
+/* ---- Very Small Phones ---- */
+@media (max-width: 360px) {
+  .edt-form-card {
+    padding: 16px 12px 20px;
+  }
+
+  .edt-header-title h2 {
+    font-size: 16px;
+  }
+
+  .edt-form-group {
+    gap: 4px;
+  }
+
+  .edt-input-wrapper input {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .edt-save-btn {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+
+  .edt-cancel-btn {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+}

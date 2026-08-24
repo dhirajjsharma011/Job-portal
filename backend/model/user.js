@@ -1,0 +1,65 @@
+const mongoose = require('mongoose');
+
+const userSchema = new mongoose.Schema({
+
+    name:{
+        type:String
+    },
+  fullName: {
+    type: String,
+    required: [true, 'Full name is required'],
+    trim: true
+  },
+  email: {
+    type: String,
+    required: [true, 'Email is required'],
+    unique: true, // Ek email se ek hi account
+    lowercase: true,
+    trim: true
+  },
+  contactNumber: {
+    type: String,
+    required: [true, 'Contact number is required']
+  },
+  password: {
+    type: String,
+    required: [true, 'Password is required'],
+    minlength: 6 // Security ke liye minimum length
+  },
+  resume: {
+    type: String, // Yahan file ka path ya URL store hoga
+    default: null
+  },
+  createdAt: {
+    type: Date,
+    default: Date.now
+  }
+,
+    
+resetPasswordToken: {
+  type: String,
+},
+
+resetPasswordExpire: {
+  type: Date,
+},
+    contact: {
+        type: String
+    },
+    tagline: {
+        type: String
+    },
+    website: {
+        type: String
+    },
+    logoName: {
+        type: String
+    },
+    role:{
+   type:String,
+   default:"user"
+}
+
+})
+
+module.exports = mongoose.model('User', userSchema);

@@ -1,0 +1,135 @@
+.jobseeker-details-container {
+  padding: 30px;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  margin-left: 260px;
+}
+
+.details-card {
+  background: #ffffff;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.details-card h2 {
+  color: #212529;
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.details-card hr {
+  border: 0;
+  border-top: 1px solid #dee2e6;
+  margin-bottom: 25px;
+}
+
+.view-profile p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #495057;
+  margin-bottom: 15px;
+  border-bottom: 1px dashed #f1f3f5;
+  padding-bottom: 10px;
+}
+
+.view-profile strong {
+  color: #212529;
+  display: inline-block;
+  width: 150px;
+}
+
+.btn-back {
+  background-color: #6c757d;
+  color: #ffffff;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.profile-actions,
+.modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.btn-edit,
+.btn-delete,
+.btn-save,
+.btn-cancel {
+  padding: 11px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-edit {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.btn-delete {
+  background-color: #dc3545;
+  color: #ffffff;
+}
+
+.btn-save {
+  background-color: #198754;
+  color: #ffffff;
+}
+
+.btn-cancel {
+  background-color: #e2e3e5;
+  color: #383d41;
+}
+
+.edit-profile-form .form-group {
+  margin-bottom: 20px;
+}
+
+.edit-profile-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #343a40;
+  font-size: 14px;
+}
+
+.edit-profile-form input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #495057;
+  box-sizing: border-box;
+}
+
+.loading-box,
+.no-data {
+  text-align: center;
+  font-size: 18px;
+  color: #6c757d;
+  padding: 50px;
+  background: #ffffff;
+  max-width: 400px;
+  margin: 100px auto;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .jobseeker-details-container {
+    margin-left: 60px;
+    padding: 15px;
+  }
+}

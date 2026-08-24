@@ -1,0 +1,559 @@
+/* ============================================
+   ADMIN PAGE EDITOR - Light Theme | Green Accent
+   ============================================ */
+
+/* ----- Container ----- */
+.admin-page-editor-main {
+  padding: 28px 32px;
+  min-height: 100vh;
+  background: #F8FAFC;
+  color: #1E293B;
+}
+
+/* ----- Header ----- */
+.admin-dashboard-header {
+  margin-bottom: 28px;
+}
+
+.admin-dashboard-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 4px 0;
+  color: #1E293B;
+}
+
+.admin-dashboard-header h1 span {
+  color: #22C55E;
+}
+
+.admin-dashboard-header p {
+  font-size: 14px;
+  color: #64748B;
+  margin: 0;
+}
+
+/* ----- Message / Notification ----- */
+.admin-editor-message {
+  padding: 14px 20px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  animation: slideIn 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.admin-editor-message:contains("success") {
+  background: #F0FDF4;
+  border: 1px solid #86EFAC;
+  color: #22C55E;
+}
+
+.admin-editor-message:contains("updated") {
+  background: #F0FDF4;
+  border: 1px solid #86EFAC;
+  color: #22C55E;
+}
+
+.admin-editor-message:contains("error") {
+  background: #FEF2F2;
+  border: 1px solid #FECACA;
+  color: #EF4444;
+}
+
+.admin-editor-message:contains("not") {
+  background: #FEF2F2;
+  border: 1px solid #FECACA;
+  color: #EF4444;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ----- Loading State ----- */
+.admin-dashboard-card {
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 60px 20px;
+  text-align: center;
+  border: 1px solid #E2E8F0;
+  color: #64748B;
+  font-size: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.admin-dashboard-card::before {
+  content: '';
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  border: 3px solid #E2E8F0;
+  border-top-color: #22C55E;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin-right: 12px;
+  vertical-align: middle;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+/* ----- Form ----- */
+.admin-page-editor-form {
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 32px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+  max-width: 800px;
+}
+
+.admin-page-editor-form:hover {
+  border-color: #86EFAC;
+  box-shadow: 0 8px 32px rgba(34, 197, 94, 0.06);
+}
+
+.admin-page-editor-form label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1E293B;
+  margin-bottom: 20px;
+}
+
+.admin-page-editor-form label:last-of-type {
+  margin-bottom: 28px;
+}
+
+.admin-page-editor-form label .required {
+  color: #EF4444;
+  margin-left: 2px;
+}
+
+.admin-page-editor-form input,
+.admin-page-editor-form textarea {
+  width: 100%;
+  padding: 12px 16px;
+  margin-top: 6px;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  color: #1E293B;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.3s ease;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.admin-page-editor-form input::placeholder,
+.admin-page-editor-form textarea::placeholder {
+  color: #94A3B8;
+}
+
+.admin-page-editor-form input:focus,
+.admin-page-editor-form textarea:focus {
+  border-color: #22C55E;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.08);
+  background: #FFFFFF;
+}
+
+.admin-page-editor-form input:disabled,
+.admin-page-editor-form textarea:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.admin-page-editor-form textarea {
+  resize: vertical;
+  min-height: 80px;
+  line-height: 1.6;
+}
+
+/* ----- Section Divider ----- */
+.admin-page-editor-form .form-section-divider {
+  border: none;
+  border-top: 2px solid #F1F5F9;
+  margin: 24px 0;
+}
+
+/* ----- Contact Fields Group ----- */
+.admin-page-editor-form .contact-fields-group {
+  background: #F8FAFC;
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  border: 1px solid #E2E8F0;
+}
+
+.admin-page-editor-form .contact-fields-group label:last-child {
+  margin-bottom: 0;
+}
+
+.admin-page-editor-form .contact-fields-group .group-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #22C55E;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 16px;
+  display: block;
+}
+
+/* ----- Save Button ----- */
+.admin-editor-save-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 36px;
+  background: linear-gradient(135deg, #22C55E, #16A34A);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 180px;
+}
+
+.admin-editor-save-btn:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(34, 197, 94, 0.3);
+}
+
+.admin-editor-save-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.admin-editor-save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.admin-editor-save-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* ----- Button Loading State ----- */
+.admin-editor-save-btn .btn-spinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #FFFFFF;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+/* ----- Form Actions Row ----- */
+.admin-page-editor-form .form-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.admin-page-editor-form .form-actions .form-hint {
+  font-size: 13px;
+  color: #64748B;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 992px) {
+  .admin-page-editor-main {
+    padding: 20px;
+  }
+
+  .admin-dashboard-header h1 {
+    font-size: 24px;
+  }
+
+  .admin-page-editor-form {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-page-editor-main {
+    padding: 16px;
+  }
+
+  .admin-dashboard-header h1 {
+    font-size: 22px;
+  }
+
+  .admin-dashboard-header p {
+    font-size: 13px;
+  }
+
+  .admin-page-editor-form {
+    padding: 20px;
+    border-radius: 12px;
+  }
+
+  .admin-page-editor-form label {
+    font-size: 13px;
+  }
+
+  .admin-page-editor-form input,
+  .admin-page-editor-form textarea {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .admin-editor-save-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 12px 24px;
+    font-size: 15px;
+  }
+
+  .admin-page-editor-form .contact-fields-group {
+    padding: 16px;
+  }
+
+  .admin-editor-message {
+    padding: 12px 16px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-page-editor-main {
+    padding: 12px;
+  }
+
+  .admin-dashboard-header h1 {
+    font-size: 18px;
+  }
+
+  .admin-dashboard-header p {
+    font-size: 12px;
+  }
+
+  .admin-page-editor-form {
+    padding: 16px;
+    border-radius: 10px;
+  }
+
+  .admin-page-editor-form label {
+    font-size: 12px;
+    margin-bottom: 16px;
+  }
+
+  .admin-page-editor-form input,
+  .admin-page-editor-form textarea {
+    padding: 8px 12px;
+    font-size: 12px;
+    border-radius: 8px;
+  }
+
+  .admin-page-editor-form textarea {
+    min-height: 60px;
+  }
+
+  .admin-editor-save-btn {
+    padding: 10px 20px;
+    font-size: 14px;
+    min-width: unset;
+  }
+
+  .admin-editor-message {
+    padding: 10px 14px;
+    font-size: 12px;
+    border-radius: 8px;
+  }
+
+  .admin-page-editor-form .contact-fields-group {
+    padding: 12px;
+    border-radius: 8px;
+  }
+
+  .admin-page-editor-form .contact-fields-group .group-title {
+    font-size: 12px;
+  }
+
+  .admin-dashboard-card {
+    padding: 40px 16px;
+    font-size: 14px;
+  }
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@media print {
+  .admin-page-editor-main {
+    background: white !important;
+    padding: 20px !important;
+  }
+
+  .admin-editor-save-btn,
+  .admin-dashboard-card::before {
+    display: none !important;
+  }
+
+  .admin-page-editor-form {
+    border: 1px solid #ddd !important;
+    box-shadow: none !important;
+  }
+
+  .admin-page-editor-form input,
+  .admin-page-editor-form textarea {
+    border: 1px solid #ddd !important;
+    background: #fafafa !important;
+  }
+
+  .admin-editor-message {
+    border: 1px solid #ddd !important;
+    background: #fafafa !important;
+    color: #1E293B !important;
+  }
+
+  .admin-dashboard-header h1 {
+    color: #1E293B !important;
+  }
+
+  .admin-dashboard-header p {
+    color: #64748B !important;
+  }
+}
+
+/* ============================================
+   DARK MODE SUPPORT (Optional)
+   ============================================ */
+
+@media (prefers-color-scheme: dark) {
+  /* If you want dark mode support, uncomment this */
+  /*
+  .admin-page-editor-main {
+    background: #0F172A;
+    color: #F1F5F9;
+  }
+
+  .admin-dashboard-header h1 {
+    color: #F1F5F9;
+  }
+
+  .admin-dashboard-header p {
+    color: #94A3B8;
+  }
+
+  .admin-page-editor-form {
+    background: #1E293B;
+    border-color: rgba(255, 255, 255, 0.06);
+  }
+
+  .admin-page-editor-form label {
+    color: #F1F5F9;
+  }
+
+  .admin-page-editor-form input,
+  .admin-page-editor-form textarea {
+    background: #0F172A;
+    border-color: rgba(255, 255, 255, 0.06);
+    color: #F1F5F9;
+  }
+
+  .admin-page-editor-form input:focus,
+  .admin-page-editor-form textarea:focus {
+    background: #1E293B;
+    border-color: #22C55E;
+  }
+
+  .admin-page-editor-form .contact-fields-group {
+    background: #0F172A;
+    border-color: rgba(255, 255, 255, 0.06);
+  }
+
+  .admin-dashboard-card {
+    background: #1E293B;
+    border-color: rgba(255, 255, 255, 0.06);
+    color: #94A3B8;
+  }
+
+  .admin-editor-message {
+    background: #1E293B;
+    border-color: rgba(255, 255, 255, 0.06);
+    color: #F1F5F9;
+  }
+
+  .admin-editor-message:contains("success"),
+  .admin-editor-message:contains("updated") {
+    background: rgba(34, 197, 94, 0.1);
+    border-color: rgba(34, 197, 94, 0.2);
+    color: #34D399;
+  }
+
+  .admin-editor-message:contains("error"),
+  .admin-editor-message:contains("not") {
+    background: rgba(239, 68, 68, 0.1);
+    border-color: rgba(239, 68, 68, 0.2);
+    color: #F87171;
+  }
+
+  .admin-page-editor-form .form-actions .form-hint {
+    color: #64748B;
+  }
+  */
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.admin-page-editor-form {
+  animation: fadeInUp 0.5s ease;
+}
+
+/* ============================================
+   CUSTOM SCROLLBAR
+   ============================================ */
+
+.admin-page-editor-main::-webkit-scrollbar {
+  width: 6px;
+}
+
+.admin-page-editor-main::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+.admin-page-editor-main::-webkit-scrollbar-thumb {
+  background: #22C55E;
+  border-radius: 10px;
+}
+
+.admin-page-editor-main::-webkit-scrollbar-thumb:hover {
+  background: #16A34A;
+}

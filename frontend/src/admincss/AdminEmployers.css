@@ -1,0 +1,162 @@
+/* ==========================================
+   Admin Employers Datatable CSS
+   ========================================== */
+
+:root {
+  --emp-canvas: #f8fafc;            /* Light theme dashboard layout background */
+  --emp-card: #ffffff;
+  --emp-text-dark: #0f172a;        /* Slate 900 */
+  --emp-text-muted: #64748b;       /* Slate 500 */
+  --emp-border: #e2e8f0;          /* Slate 200 */
+  --emp-primary: #6366f1;         /* Indigo Theme Accent */
+  --emp-primary-hover: #4f46e5;
+  --emp-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+}
+
+/* Base Wrapper Grid */
+.admin-table-container {
+  background-color: var(--emp-canvas);
+  min-height: 100vh;
+  padding: 2rem;
+  margin-left: 280px; /* Sidebar offset */
+  font-family: 'Inter', system-ui, sans-serif;
+  color: var(--emp-text-dark);
+  box-sizing: border-box;
+}
+
+/* --- 1. Dynamic Table Header Block --- */
+.admin-header {
+  margin-bottom: 1.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.admin-header h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0;
+  position: relative;
+}
+
+/* --- 2. Table Structural Wrapper --- */
+.table-wrapper {
+  background-color: var(--emp-card);
+  border: 1px solid var(--emp-border);
+  border-radius: 12px;
+  box-shadow: var(--emp-shadow);
+  overflow-x: auto; /* Responsive Horizontal Scroll safe */
+}
+
+.admin-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.925rem;
+}
+
+/* Table Head Styling */
+.admin-data-table thead tr {
+  background-color: #f1f5f9; /* Soft Slate Head */
+  border-bottom: 1px solid var(--emp-border);
+}
+
+.admin-data-table th {
+  padding: 1rem 1.25rem;
+  font-weight: 600;
+  color: #475569; /* Slate 600 */
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Table Body Row Alignment */
+.admin-data-table tbody tr {
+  border-bottom: 1px solid var(--emp-border);
+  transition: background-color 0.15s ease;
+}
+
+.admin-data-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.admin-data-table tbody tr:hover {
+  background-color: #f8fafc; /* Subtle row highlight on hover */
+}
+
+.admin-data-table td {
+  padding: 1rem 1.25rem;
+  color: #334155; /* Slate 700 */
+  vertical-align: middle;
+}
+
+/* Custom Typography Utilities */
+.fw-semibold {
+  font-weight: 600;
+  color: var(--emp-text-dark) !important;
+}
+
+/* --- 3. View Profile Button Styling --- */
+.btn-view {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  padding: 0.45rem 1rem;
+  border-radius: 6px;
+  font-size: 0.825rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-view:hover {
+  background-color: var(--emp-primary);
+  border-color: var(--emp-primary);
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(99, 102, 241, 0.2);
+}
+
+/* --- 4. Loading & Fallback Screen States --- */
+.loading-box {
+  background-color: var(--emp-card);
+  border: 1px solid var(--emp-border);
+  border-radius: 12px;
+  padding: 4rem;
+  text-align: center;
+  font-weight: 600;
+  color: var(--emp-text-muted);
+  font-size: 1.1rem;
+  box-shadow: var(--emp-shadow);
+}
+
+.no-data {
+  background-color: var(--emp-card);
+  border: 1px solid var(--emp-border);
+  border-radius: 12px;
+  padding: 4rem;
+  text-align: center;
+  color: var(--emp-text-muted);
+  font-size: 1rem;
+  box-shadow: var(--emp-shadow);
+}
+
+/* --- 5. Tablet & Mobile Layout Adapters --- */
+@media (max-width: 1024px) {
+  .admin-table-container {
+    margin-left: 76px; /* Icon sidebar responsive compatibility */
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-table-container {
+    margin-left: 0; /* Full width viewport for pure mobile layout */
+    padding: 1rem;
+  }
+  
+  .admin-header h2 {
+    font-size: 1.25rem;
+  }
+}

@@ -1,0 +1,780 @@
+/* ============================================
+   LIST EMPLOYEES - Light Theme | Green Accent
+   ============================================ */
+
+/* ----- Container ----- */
+.emp-panel-main-container {
+  padding: 28px 32px;
+  min-height: 100vh;
+  background: #F8FAFC;
+  color: #1E293B;
+}
+
+/* ----- Table Card ----- */
+.emp-panel-table-card {
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 28px 32px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+}
+
+.emp-panel-table-card:hover {
+  border-color: #86EFAC;
+  box-shadow: 0 8px 32px rgba(34, 197, 94, 0.06);
+}
+
+/* ----- Header ----- */
+.emp-panel-card-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #F1F5F9;
+  flex-wrap: wrap;
+}
+
+.emp-panel-header-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #DCFCE7;
+  color: #22C55E;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.emp-panel-header-text-block {
+  flex: 1;
+}
+
+.emp-panel-header-text-block h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+  color: #1E293B;
+}
+
+.emp-panel-header-text-block h2 span {
+  color: #22C55E;
+}
+
+.emp-panel-header-text-block p {
+  font-size: 14px;
+  color: #64748B;
+  margin: 4px 0 0 0;
+}
+
+.emp-panel-counter-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 18px;
+  background: #DCFCE7;
+  color: #22C55E;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.emp-panel-counter-badge span {
+  font-size: 18px;
+}
+
+/* ----- Loading State ----- */
+.emp-panel-loading-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  gap: 16px;
+}
+
+.emp-panel-spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid #E2E8F0;
+  border-top-color: #22C55E;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+.emp-panel-loading-state p {
+  color: #64748B;
+  font-size: 15px;
+  margin: 0;
+}
+
+/* ----- Empty State ----- */
+.emp-panel-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+  gap: 12px;
+}
+
+.emp-panel-empty-state svg {
+  color: #94A3B8;
+}
+
+.emp-panel-empty-state p {
+  color: #64748B;
+  font-size: 15px;
+  margin: 0;
+}
+
+/* ----- Table Wrapper ----- */
+.emp-panel-responsive-wrapper {
+  overflow-x: auto;
+  border-radius: 12px;
+}
+
+/* ----- Table ----- */
+.emp-panel-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+/* Table Head */
+.emp-panel-data-table thead {
+  background: #F8FAFC;
+}
+
+.emp-panel-data-table thead th {
+  padding: 12px 16px;
+  text-align: left;
+  color: #475569;
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #E2E8F0;
+  white-space: nowrap;
+}
+
+/* Table Body */
+.emp-panel-data-table tbody tr {
+  border-bottom: 1px solid #F1F5F9;
+  transition: all 0.25s ease;
+}
+
+.emp-panel-data-table tbody tr:hover {
+  background: #F8FAFC;
+}
+
+.emp-panel-data-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.emp-panel-data-table tbody td {
+  padding: 12px 16px;
+  vertical-align: middle;
+}
+
+/* ----- Index Column ----- */
+.emp-panel-cell-index {
+  font-weight: 700;
+  color: #94A3B8;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* ----- Avatar / Logo ----- */
+.emp-panel-avatar-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 1px solid #E2E8F0;
+}
+
+.emp-panel-avatar-fallback {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #22C55E, #16A34A);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+/* ----- Name Column ----- */
+.emp-panel-name-column {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.emp-panel-primary-name {
+  font-weight: 600;
+  color: #1E293B;
+}
+
+.emp-panel-sub-tagline {
+  font-size: 12px;
+  color: #64748B;
+}
+
+/* ----- Icon Links ----- */
+.emp-panel-icon-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #64748B;
+}
+
+.emp-panel-icon-link svg {
+  color: #94A3B8;
+  flex-shrink: 0;
+}
+
+.emp-panel-icon-link span {
+  word-break: break-all;
+}
+
+/* ----- Website Link ----- */
+.emp-panel-web-anchor {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  background: #DCFCE7;
+  color: #22C55E;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.emp-panel-web-anchor:hover {
+  background: #22C55E;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.2);
+}
+
+.emp-panel-web-anchor svg {
+  flex-shrink: 0;
+}
+
+.emp-panel-not-available {
+  color: #94A3B8;
+}
+
+/* ----- Action Button ----- */
+.emp-panel-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  background: #FFFFFF;
+  color: #64748B;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.emp-panel-action-btn:hover {
+  border-color: #22C55E;
+  color: #22C55E;
+  background: #F0FDF4;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.08);
+}
+
+.emp-panel-action-btn:active {
+  transform: scale(0.95);
+}
+
+.emp-panel-action-btn svg {
+  flex-shrink: 0;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 1024px) {
+  .emp-panel-main-container {
+    padding: 20px;
+  }
+
+  .emp-panel-table-card {
+    padding: 24px 20px;
+  }
+
+  .emp-panel-data-table {
+    font-size: 13px;
+  }
+
+  .emp-panel-data-table thead th,
+  .emp-panel-data-table tbody td {
+    padding: 10px 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .emp-panel-main-container {
+    padding: 16px;
+  }
+
+  .emp-panel-table-card {
+    padding: 20px 16px;
+    border-radius: 12px;
+  }
+
+  .emp-panel-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .emp-panel-header-text-block h2 {
+    font-size: 18px;
+  }
+
+  .emp-panel-header-text-block p {
+    font-size: 13px;
+  }
+
+  .emp-panel-counter-badge {
+    align-self: flex-start;
+  }
+
+  .emp-panel-data-table {
+    font-size: 12px;
+  }
+
+  .emp-panel-data-table thead th,
+  .emp-panel-data-table tbody td {
+    padding: 8px 10px;
+  }
+
+  .emp-panel-avatar-img,
+  .emp-panel-avatar-fallback {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 13px;
+  }
+
+  .emp-panel-primary-name {
+    font-size: 13px;
+  }
+
+  .emp-panel-sub-tagline {
+    font-size: 11px;
+  }
+
+  .emp-panel-web-anchor {
+    padding: 2px 10px;
+    font-size: 12px;
+  }
+
+  .emp-panel-action-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+  }
+
+  .emp-panel-cell-index {
+    font-size: 12px;
+  }
+
+  /* Hide less important columns on mobile */
+  .emp-panel-data-table thead th:nth-child(5),
+  .emp-panel-data-table tbody td:nth-child(5) {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .emp-panel-main-container {
+    padding: 12px;
+  }
+
+  .emp-panel-table-card {
+    padding: 16px 12px;
+    border-radius: 10px;
+  }
+
+  .emp-panel-card-header {
+    gap: 8px;
+  }
+
+  .emp-panel-header-icon-box {
+    width: 36px;
+    height: 36px;
+  }
+
+  .emp-panel-header-icon-box svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .emp-panel-header-text-block h2 {
+    font-size: 16px;
+  }
+
+  .emp-panel-header-text-block p {
+    font-size: 12px;
+  }
+
+  .emp-panel-counter-badge {
+    font-size: 12px;
+    padding: 4px 14px;
+  }
+
+  .emp-panel-counter-badge span {
+    font-size: 15px;
+  }
+
+  .emp-panel-data-table thead th,
+  .emp-panel-data-table tbody td {
+    padding: 6px 8px;
+    font-size: 11px;
+  }
+
+  .emp-panel-avatar-img,
+  .emp-panel-avatar-fallback {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    font-size: 11px;
+  }
+
+  .emp-panel-primary-name {
+    font-size: 12px;
+  }
+
+  .emp-panel-sub-tagline {
+    font-size: 10px;
+  }
+
+  .emp-panel-icon-link {
+    gap: 4px;
+    font-size: 11px;
+  }
+
+  .emp-panel-icon-link svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  .emp-panel-web-anchor {
+    padding: 2px 8px;
+    font-size: 11px;
+    gap: 4px;
+  }
+
+  .emp-panel-web-anchor svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  .emp-panel-action-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+  }
+
+  .emp-panel-action-btn svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .emp-panel-cell-index {
+    font-size: 11px;
+  }
+
+  /* Hide more columns on very small screens */
+  .emp-panel-data-table thead th:nth-child(6),
+  .emp-panel-data-table tbody td:nth-child(6) {
+    display: none;
+  }
+
+  .emp-panel-data-table thead th:nth-child(4),
+  .emp-panel-data-table tbody td:nth-child(4) {
+    max-width: 100px;
+  }
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@media print {
+  .emp-panel-main-container {
+    background: white !important;
+    padding: 20px !important;
+  }
+
+  .emp-panel-table-card {
+    border: 1px solid #ddd !important;
+    box-shadow: none !important;
+    padding: 20px !important;
+  }
+
+  .emp-panel-action-btn,
+  .emp-panel-web-anchor {
+    display: none !important;
+  }
+
+  .emp-panel-data-table thead {
+    background: #f1f5f9 !important;
+  }
+
+  .emp-panel-data-table thead th {
+    color: #1E293B !important;
+  }
+
+  .emp-panel-data-table tbody tr {
+    border-bottom: 1px solid #ddd !important;
+  }
+
+  .emp-panel-data-table tbody tr:hover {
+    background: none !important;
+  }
+
+  .emp-panel-avatar-img,
+  .emp-panel-avatar-fallback {
+    border: 1px solid #ddd !important;
+  }
+
+  .emp-panel-header-text-block h2 {
+    color: #1E293B !important;
+  }
+
+  .emp-panel-header-text-block p {
+    color: #64748B !important;
+  }
+
+  .emp-panel-counter-badge {
+    background: #f1f5f9 !important;
+    color: #1E293B !important;
+  }
+
+  .emp-panel-loading-state,
+  .emp-panel-empty-state {
+    display: none !important;
+  }
+}
+
+/* ============================================
+   DARK MODE SUPPORT (Optional)
+   ============================================ */
+
+@media (prefers-color-scheme: dark) {
+  /* If you want dark mode support, uncomment this */
+  /*
+  .emp-panel-main-container {
+    background: #0F172A;
+  }
+
+  .emp-panel-table-card {
+    background: #1E293B;
+    border-color: rgba(255, 255, 255, 0.06);
+  }
+
+  .emp-panel-card-header {
+    border-bottom-color: rgba(255, 255, 255, 0.06);
+  }
+
+  .emp-panel-header-text-block h2 {
+    color: #F1F5F9;
+  }
+
+  .emp-panel-header-text-block p {
+    color: #94A3B8;
+  }
+
+  .emp-panel-data-table thead {
+    background: #0F172A;
+  }
+
+  .emp-panel-data-table thead th {
+    color: #94A3B8;
+    border-bottom-color: rgba(255, 255, 255, 0.06);
+  }
+
+  .emp-panel-data-table tbody tr {
+    border-bottom-color: rgba(255, 255, 255, 0.04);
+  }
+
+  .emp-panel-data-table tbody tr:hover {
+    background: #0F172A;
+  }
+
+  .emp-panel-data-table tbody td {
+    color: #F1F5F9;
+  }
+
+  .emp-panel-primary-name {
+    color: #F1F5F9;
+  }
+
+  .emp-panel-sub-tagline {
+    color: #94A3B8;
+  }
+
+  .emp-panel-icon-link {
+    color: #94A3B8;
+  }
+
+  .emp-panel-icon-link svg {
+    color: #64748B;
+  }
+
+  .emp-panel-action-btn {
+    background: #0F172A;
+    border-color: rgba(255, 255, 255, 0.06);
+    color: #94A3B8;
+  }
+
+  .emp-panel-action-btn:hover {
+    background: rgba(34, 197, 94, 0.1);
+    border-color: #22C55E;
+    color: #22C55E;
+  }
+
+  .emp-panel-avatar-fallback {
+    background: linear-gradient(135deg, #22C55E, #16A34A);
+  }
+
+  .emp-panel-counter-badge {
+    background: rgba(34, 197, 94, 0.15);
+    color: #34D399;
+  }
+
+  .emp-panel-web-anchor {
+    background: rgba(34, 197, 94, 0.15);
+    color: #34D399;
+  }
+
+  .emp-panel-web-anchor:hover {
+    background: #22C55E;
+    color: white;
+  }
+
+  .emp-panel-empty-state p {
+    color: #94A3B8;
+  }
+
+  .emp-panel-loading-state p {
+    color: #94A3B8;
+  }
+
+  .emp-panel-avatar-img {
+    border-color: rgba(255, 255, 255, 0.06);
+  }
+
+  .emp-panel-cell-index {
+    color: #64748B;
+  }
+
+  .emp-panel-not-available {
+    color: #64748B;
+  }
+  */
+}
+
+/* ============================================
+   CUSTOM SCROLLBAR
+   ============================================ */
+
+.emp-panel-main-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.emp-panel-main-container::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+.emp-panel-main-container::-webkit-scrollbar-thumb {
+  background: #22C55E;
+  border-radius: 10px;
+}
+
+.emp-panel-main-container::-webkit-scrollbar-thumb:hover {
+  background: #16A34A;
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.emp-panel-table-card {
+  animation: fadeInUp 0.5s ease;
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+/* Text truncate for long emails/names */
+.emp-panel-text-truncate {
+  max-width: 150px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: inline-block;
+}
+
+/* Status badge (if needed later) */
+.emp-panel-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 12px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.emp-panel-status-active {
+  background: #DCFCE7;
+  color: #22C55E;
+}
+
+.emp-panel-status-inactive {
+  background: #FEE2E2;
+  color: #EF4444;
+}
+
+.emp-panel-status-pending {
+  background: #FEF3C7;
+  color: #F59E0B;
+}

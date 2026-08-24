@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+/* =========================================
+   Base Page Layout
+   ========================================= */
+.admin-login-page {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #f8fafc; /* Clean off-white background */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================================
+   The Dashing Login Box
+   ========================================= */
+.admin-login-box {
+  margin: auto;
+  background: #ffffff;
+  width: 100%;
+  max-width: 390px;
+  padding: 45px 35px;
+  border-radius: 16px; /* Smooth rounded corners */
+  border: 1px solid #e2e8f0;
+  
+  /* ⭐ DASHING TOUCH 1: High-end professional crisp shadow */
+  box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.05), 
+              0 10px 10px -5px rgba(15, 23, 42, 0.03);
+  
+  position: relative;
+}
+
+/* ⭐ DASHING TOUCH 2: Minimalist Top Indicator Badge */
+.admin-login-box::before {
+  content: 'SYSTEM CONTROL';
+  position: absolute;
+  top: 20px;
+  left: 35px;
+  font-size: 0.7rem;
+  color: #64748b;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.admin-login-box h1 {
+  color: #0f172a; /* Slate black */
+  font-size: 1.75rem;
+  font-weight: 800;
+  margin-top: 15px;
+  margin-bottom: 30px;
+  letter-spacing: -0.5px;
+}
+
+/* =========================================
+   Form Elements
+   ========================================= */
+.admin-login-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Input Fields */
+.admin-login-box input {
+  padding: 14px 18px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #334155;
+  background-color: #ffffff;
+  transition: all 0.2s ease-in-out;
+  box-sizing: border-box;
+}
+
+.admin-login-box input::placeholder {
+  color: #94a3b8;
+}
+
+/* ⭐ DASHING TOUCH 3: Sharp Slate Focus Border */
+.admin-login-box input:focus {
+  outline: none;
+  border-color: #0f172a; /* Focus hote hi border ekdum dark solid ho jayegi */
+  box-shadow: 0 0 0 4px rgba(15, 23, 42, 0.08); /* Minimalist dark glow */
+}
+
+/* =========================================
+   Solid Dashing Button
+   ========================================= */
+.admin-login-box button {
+  margin-top: 8px;
+  background-color: #0f172a; /* Deep Slate Black - Looks extremely powerful */
+  color: #ffffff;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* ⭐ DASHING TOUCH 4: Dynamic Interactive Hover */
+.admin-login-box button:hover {
+  background-color: #1e293b; /* Slightly lighter on hover */
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+}
+
+.admin-login-box button:active {
+  transform: scale(0.98); /* Click karne par crisp press effect */
+}

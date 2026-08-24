@@ -1,0 +1,349 @@
+
+:root {
+  --jnv-primary: #4f46e5;         /* Premium Indigo */
+  --jnv-primary-light: #eef2ff;
+  --jnv-bg: #ffffff;
+  --jnv-text: #0f172a;            /* Slate 900 */
+  --jnv-text-muted: #64748b;      /* Slate 500 */
+  --jnv-border: #e2e8f0;          /* Slate 200 */
+  --jnv-radius: 10px;
+  --jnv-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+  --jnv-transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Master Grid Structure */
+.jnv-platform-navbar {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  height: 65px;
+  background-color: var(--jnv-bg);
+  border-bottom: 1px solid var(--jnv-border);
+  padding: 0 2rem;
+  font-family: 'Inter', system-ui, sans-serif;
+  position: sticky;
+  top: 10px; /* `Nav.css` ke exact neeche fit hone ke liye */
+  z-index: 999;
+}
+
+/* --- 1. Brand Platform Logo --- */
+.jnv-platform-logo-zone {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.jnv-platform-graphic-cube {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, var(--jnv-primary), #6366f1);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 800;
+  font-size: 1.1rem;
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.25);
+}
+
+.jnv-platform-cube-glow {
+  position: absolute;
+  inset: 0;
+  border-radius: 8px;
+  background: inherit;
+  filter: blur(4px);
+  opacity: 0.4;
+  z-index: -1;
+}
+
+.jnv-platform-logo-text {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--jnv-text);
+  letter-spacing: -0.02em;
+}
+
+.jnv-platform-text-gradient {
+  background: linear-gradient(to right, var(--jnv-primary), #818cf8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* --- 2. Central Navigation Links & Buttons --- */
+.jnv-platform-links-segment {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.jnv-platform-dropdown-anchor {
+  position: relative;
+}
+
+.jnv-platform-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  border: none;
+  color: var(--jnv-text-muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0.55rem 0.9rem;
+  border-radius: var(--jnv-radius);
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--jnv-transition);
+}
+
+.jnv-platform-nav-btn:hover,
+.jnv-platform-state-active {
+  color: var(--jnv-primary);
+  background-color: #f8fafc;
+}
+
+/* Chevron Rotation Animation */
+.jnv-platform-chevron {
+  transition: transform 0.2s ease;
+  color: #94a3b8;
+}
+
+.jnv-platform-rotate-up {
+  transform: rotate(180deg);
+  color: var(--jnv-primary);
+}
+
+/* Floating Flyout Card (Jobs Menu) */
+.jnv-platform-flyout-card {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  background-color: var(--jnv-bg);
+  border: 1px solid var(--jnv-border);
+  border-radius: var(--jnv-radius);
+  box-shadow: var(--jnv-shadow);
+  min-width: 170px;
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  animation: jnvFadeIn 0.15s ease-out;
+}
+
+.jnv-platform-flyout-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.55rem 0.75rem;
+  color: #475569;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: var(--jnv-transition);
+}
+
+.jnv-platform-flyout-item:hover {
+  background-color: var(--jnv-primary-light);
+  color: var(--jnv-primary);
+}
+
+/* Indicator Dots Inside Jobs Menu */
+.jnv-platform-indicator-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.jnv-platform-indicator-dot.blue { background-color: #3b82f6; }
+.jnv-platform-indicator-dot.purple { background-color: #a855f7; }
+
+/* --- 3. Right Action Deck & Profile Dynamic Area --- */
+.jnv-platform-actions-segment {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+/* Premium Profile Pill */
+.jnv-platform-profile-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background-color: #f8fafc;
+  border: 1px solid var(--jnv-border);
+  padding: 0.4rem 0.85rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: var(--jnv-transition);
+}
+
+.jnv-platform-profile-pill:hover,
+.jnv-platform-pill-active {
+  border-color: #cbd5e1;
+  background-color: #f1f5f9;
+}
+
+.jnv-platform-avatar-media {
+  width: 26px;
+  height: 26px;
+  object-fit: cover;
+  border-radius: 50%;
+  background-color: #ffffff;
+}
+
+.jnv-platform-avatar-text-fallback {
+  width: 26px;
+  height: 26px;
+  background-color: var(--jnv-primary);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.75rem;
+}
+
+.jnv-platform-profile-name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #334155;
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* User Dropdown Main Board */
+.jnv-platform-user-dropdown-board {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  background-color: var(--jnv-bg);
+  border: 1px solid var(--jnv-border);
+  border-radius: var(--jnv-radius);
+  box-shadow: var(--jnv-shadow);
+  width: 240px;
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  animation: jnvFadeIn 0.15s ease-out;
+}
+
+.jnv-platform-user-profile-summary {
+  padding: 0.25rem 0.5rem 0.5rem 0.5rem;
+}
+
+.jnv-platform-summary-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--jnv-text);
+  margin: 0;
+}
+
+.jnv-platform-summary-subtitle {
+  font-size: 0.775rem;
+  color: var(--jnv-text-muted);
+  margin: 2px 0 0 0;
+  word-break: break-all;
+}
+
+.jnv-platform-board-divider {
+  height: 1px;
+  background-color: var(--jnv-border);
+  margin: 0.5rem 0;
+}
+
+.jnv-platform-board-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.55rem 0.5rem;
+  color: #475569;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  background: transparent;
+  border: none;
+  width: 100%;
+  text-align: left;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: var(--jnv-transition);
+}
+
+.jnv-platform-board-item:hover {
+  background-color: #f8fafc;
+  color: var(--jnv-text);
+}
+
+.jnv-platform-board-item svg {
+  color: #94a3b8;
+}
+
+/* Critical Action Red Color Theme */
+.jnv-platform-critical-logout:hover {
+  background-color: #fef2f2;
+  color: #ef4444;
+}
+
+.jnv-platform-critical-logout:hover svg {
+  color: #ef4444;
+}
+
+/* Default Outstate Call To Action Neon/Bold Button */
+.jnv-platform-cta-neon-btn {
+  text-decoration: none;
+  background-color: var(--jnv-primary);
+  color: white;
+  padding: 0.5rem 1.1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px -1px rgba(79, 70, 229, 0.15);
+  transition: var(--jnv-transition);
+}
+
+.jnv-platform-cta-neon-btn:hover {
+  background-color: var(--jnv-primary-hover);
+  transform: translateY(-1px);
+}
+
+/* FadeIn Keyframes Animation */
+@keyframes jnvFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- 4. Responsive Handlers --- */
+@media (max-width: 768px) {
+  .jnv-platform-navbar {
+    padding: 0 1rem;
+  }
+  
+  .jnv-platform-nav-btn span,
+  .jnv-platform-profile-name,
+  .jnv-platform-chevron {
+    display: none;
+  }
+  
+  .jnv-platform-nav-btn {
+    padding: 0.65rem;
+  }
+  
+  .jnv-platform-profile-pill {
+    padding: 0.35rem;
+  }
+}

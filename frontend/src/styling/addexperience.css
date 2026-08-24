@@ -1,0 +1,605 @@
+/* ============================================
+   ADD EXPERIENCE - Light Theme | Green Accent
+   ============================================ */
+
+/* ----- Container ----- */
+.exp-form-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 20px;
+  background: #F8FAFC;
+  color: #1E293B;
+}
+
+/* ----- Card ----- */
+.exp-form-card {
+  max-width: 580px;
+  width: 100%;
+  background: #FFFFFF;
+  border-radius: 20px;
+  padding: 36px 40px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.5s ease;
+}
+
+.exp-form-card:hover {
+  border-color: #86EFAC;
+  box-shadow: 0 8px 40px rgba(34, 197, 94, 0.06);
+}
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ----- Header ----- */
+.exp-form-header {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.exp-back-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  background: #FFFFFF;
+  color: #64748B;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 16px;
+}
+
+.exp-back-btn:hover {
+  border-color: #22C55E;
+  color: #22C55E;
+  transform: translateX(-4px);
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.08);
+}
+
+.exp-back-btn:active {
+  transform: scale(0.95);
+}
+
+.exp-header-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.exp-main-icon {
+  color: #22C55E;
+  background: #DCFCE7;
+  padding: 10px;
+  border-radius: 14px;
+}
+
+.exp-form-header h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+  color: #1E293B;
+}
+
+.exp-form-header h2 span {
+  color: #22C55E;
+}
+
+.exp-subtitle {
+  font-size: 14px;
+  color: #64748B;
+  margin: 0;
+}
+
+/* ----- Form ----- */
+.exp-elite-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* ----- Form Groups ----- */
+.exp-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.exp-form-group label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1E293B;
+}
+
+.exp-form-group label svg {
+  color: #22C55E;
+}
+
+.exp-form-group label span {
+  color: #1E293B;
+}
+
+.exp-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.exp-input-wrapper input {
+  width: 100%;
+  padding: 12px 16px;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  color: #1E293B;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  outline: none;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.exp-input-wrapper input::placeholder {
+  color: #94A3B8;
+}
+
+.exp-input-wrapper input:focus {
+  border-color: #22C55E;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.08);
+  background: #FFFFFF;
+}
+
+.exp-input-wrapper input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Input with icon inside */
+.exp-input-wrapper .input-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #94A3B8;
+  pointer-events: none;
+}
+
+.exp-input-wrapper input.has-icon {
+  padding-left: 40px;
+}
+
+/* ----- Form Actions ----- */
+.exp-form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.exp-cancel-btn {
+  flex: 1;
+  padding: 12px 20px;
+  background: #F1F5F9;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  color: #64748B;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.exp-cancel-btn:hover {
+  background: #E2E8F0;
+  color: #1E293B;
+  transform: translateY(-2px);
+}
+
+.exp-cancel-btn:active {
+  transform: scale(0.98);
+}
+
+.exp-save-btn {
+  flex: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #22C55E, #16A34A);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.exp-save-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(34, 197, 94, 0.3);
+}
+
+.exp-save-btn:active {
+  transform: scale(0.98);
+}
+
+.exp-save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.exp-save-btn svg {
+  flex-shrink: 0;
+}
+
+/* ----- Loading State for Button ----- */
+.exp-save-btn .btn-spinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #FFFFFF;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+  .exp-form-wrapper {
+    padding: 20px 16px;
+  }
+
+  .exp-form-card {
+    padding: 28px 24px;
+    border-radius: 16px;
+  }
+
+  .exp-form-header h2 {
+    font-size: 20px;
+  }
+
+  .exp-header-title {
+    gap: 10px;
+  }
+
+  .exp-main-icon {
+    padding: 8px;
+    border-radius: 12px;
+  }
+
+  .exp-main-icon svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .exp-form-actions {
+    flex-direction: column;
+  }
+
+  .exp-cancel-btn,
+  .exp-save-btn {
+    flex: unset;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .exp-form-group label {
+    font-size: 13px;
+  }
+
+  .exp-input-wrapper input {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .exp-form-wrapper {
+    padding: 16px 12px;
+    align-items: flex-start;
+    padding-top: 40px;
+  }
+
+  .exp-form-card {
+    padding: 20px 16px;
+    border-radius: 14px;
+  }
+
+  .exp-form-header {
+    margin-bottom: 24px;
+  }
+
+  .exp-form-header h2 {
+    font-size: 18px;
+  }
+
+  .exp-back-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+  }
+
+  .exp-back-btn svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .exp-main-icon {
+    padding: 6px;
+  }
+
+  .exp-main-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .exp-subtitle {
+    font-size: 12px;
+  }
+
+  .exp-elite-form {
+    gap: 16px;
+  }
+
+  .exp-form-group label {
+    font-size: 12px;
+    gap: 6px;
+  }
+
+  .exp-form-group label svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .exp-input-wrapper input {
+    padding: 8px 12px;
+    font-size: 12px;
+    border-radius: 8px;
+  }
+
+  .exp-form-actions {
+    margin-top: 4px;
+    gap: 8px;
+  }
+
+  .exp-cancel-btn,
+  .exp-save-btn {
+    padding: 10px 16px;
+    font-size: 13px;
+    border-radius: 8px;
+  }
+
+  .exp-save-btn svg {
+    width: 14px;
+    height: 14px;
+  }
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@media print {
+  .exp-form-wrapper {
+    background: white !important;
+    padding: 20px !important;
+  }
+
+  .exp-form-card {
+    border: 1px solid #ddd !important;
+    box-shadow: none !important;
+    padding: 20px !important;
+  }
+
+  .exp-back-btn,
+  .exp-cancel-btn,
+  .exp-save-btn {
+    display: none !important;
+  }
+
+  .exp-input-wrapper input {
+    border: 1px solid #ddd !important;
+    background: #fafafa !important;
+  }
+
+  .exp-form-header h2 {
+    color: #1E293B !important;
+  }
+
+  .exp-subtitle {
+    color: #64748B !important;
+  }
+}
+
+/* ============================================
+   DARK MODE SUPPORT (Optional)
+   ============================================ */
+
+@media (prefers-color-scheme: dark) {
+  /* If you want dark mode support, uncomment this */
+  /*
+  .exp-form-wrapper {
+    background: #0F172A;
+  }
+
+  .exp-form-card {
+    background: #1E293B;
+    border-color: rgba(255, 255, 255, 0.06);
+  }
+
+  .exp-form-header h2 {
+    color: #F1F5F9;
+  }
+
+  .exp-subtitle {
+    color: #94A3B8;
+  }
+
+  .exp-back-btn {
+    background: #1E293B;
+    border-color: rgba(255, 255, 255, 0.06);
+    color: #94A3B8;
+  }
+
+  .exp-back-btn:hover {
+    border-color: #22C55E;
+    color: #22C55E;
+  }
+
+  .exp-form-group label {
+    color: #F1F5F9;
+  }
+
+  .exp-form-group label span {
+    color: #F1F5F9;
+  }
+
+  .exp-input-wrapper input {
+    background: #0F172A;
+    border-color: rgba(255, 255, 255, 0.06);
+    color: #F1F5F9;
+  }
+
+  .exp-input-wrapper input:focus {
+    background: #1E293B;
+    border-color: #22C55E;
+  }
+
+  .exp-cancel-btn {
+    background: #0F172A;
+    border-color: rgba(255, 255, 255, 0.06);
+    color: #94A3B8;
+  }
+
+  .exp-cancel-btn:hover {
+    background: #1E293B;
+    color: #F1F5F9;
+  }
+
+  .exp-main-icon {
+    background: rgba(34, 197, 94, 0.15);
+  }
+  */
+}
+
+/* ============================================
+   CUSTOM SCROLLBAR
+   ============================================ */
+
+.exp-form-wrapper::-webkit-scrollbar {
+  width: 6px;
+}
+
+.exp-form-wrapper::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+.exp-form-wrapper::-webkit-scrollbar-thumb {
+  background: #22C55E;
+  border-radius: 10px;
+}
+
+.exp-form-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #16A34A;
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+/* Text center helper */
+.text-center {
+  text-align: center;
+}
+
+/* Margin helper */
+.mt-8 {
+  margin-top: 8px;
+}
+
+.mt-16 {
+  margin-top: 16px;
+}
+
+/* Flex helper */
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Gap helper */
+.gap-8 {
+  gap: 8px;
+}
+
+.gap-12 {
+  gap: 12px;
+}
+
+/* ============================================
+   SUCCESS ANIMATION (Optional)
+   ============================================ */
+
+@keyframes successPop {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.exp-success-icon {
+  animation: successPop 0.5s ease;
+}
+
+/* ============================================
+   INPUT VALIDATION STYLES
+   ============================================ */
+
+.exp-input-wrapper input:invalid:not(:placeholder-shown) {
+  border-color: #EF4444;
+}
+
+.exp-input-wrapper input:invalid:not(:placeholder-shown):focus {
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.08);
+}
+
+.exp-input-wrapper input:valid:not(:placeholder-shown) {
+  border-color: #22C55E;
+}
+
+.exp-input-wrapper input:valid:not(:placeholder-shown):focus {
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.08);
+}
