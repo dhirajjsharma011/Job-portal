@@ -25,7 +25,6 @@ const {
   getSingleUserzz,
   getSiteContent,
   updateSiteContent,
-  Aichat,
   applyJob,
   getAllApplications,
   updateStatus,
@@ -73,8 +72,6 @@ router.get('/All-reg-user', getRegUser);
 router.get('/site-content/:page', getSiteContent);
 router.put('/site-content/:page', updateSiteContent);
 
-// ===== AI ROUTE =====
-router.post('/ai-chat', Aichat);
 
 // ===== APPLICATION ROUTES =====
 router.post('/applications', applyJob);

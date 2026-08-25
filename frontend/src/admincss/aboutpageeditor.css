@@ -1,16 +1,25 @@
 /* ============================================
-   ADMIN PAGE EDITOR - Light Theme | Green Accent
+   ADMIN PAGE EDITOR - Modern Light | Green Accent
    ============================================ */
 
-/* ----- Container ----- */
+/* ----- Global Reset & Box Sizing ----- */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* ----- Base Container ----- */
 .admin-page-editor-main {
   padding: 28px 32px;
   min-height: 100vh;
-  background: #F8FAFC;
+  background-color: #F8FAFC;
   color: #1E293B;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #22C55E #F1F5F9;
 }
 
-/* ----- Header ----- */
+/* ----- Header Section ----- */
 .admin-dashboard-header {
   margin-bottom: 28px;
 }
@@ -20,6 +29,7 @@
   font-weight: 700;
   margin: 0 0 4px 0;
   color: #1E293B;
+  line-height: 1.2;
 }
 
 .admin-dashboard-header h1 span {
@@ -32,7 +42,7 @@
   margin: 0;
 }
 
-/* ----- Message / Notification ----- */
+/* ----- Notification Messages ----- */
 .admin-editor-message {
   padding: 14px 20px;
   border-radius: 12px;
@@ -45,44 +55,23 @@
   animation: slideIn 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.admin-editor-message:contains("success") {
-  background: #F0FDF4;
+.admin-editor-message.success,
+.admin-editor-message.updated {
+  background-color: #F0FDF4;
   border: 1px solid #86EFAC;
-  color: #22C55E;
+  color: #15803D;
 }
 
-.admin-editor-message:contains("updated") {
-  background: #F0FDF4;
-  border: 1px solid #86EFAC;
-  color: #22C55E;
-}
-
-.admin-editor-message:contains("error") {
-  background: #FEF2F2;
+.admin-editor-message.error,
+.admin-editor-message.not {
+  background-color: #FEF2F2;
   border: 1px solid #FECACA;
-  color: #EF4444;
+  color: #DC2626;
 }
 
-.admin-editor-message:contains("not") {
-  background: #FEF2F2;
-  border: 1px solid #FECACA;
-  color: #EF4444;
-}
-
-@keyframes slideIn {
-  from {
-    transform: translateY(-20px);
-    opacity: 0;
-  }
-  to {
-    transform: translateY(0);
-    opacity: 1;
-  }
-}
-
-/* ----- Loading State ----- */
+/* ----- Loading Card ----- */
 .admin-dashboard-card {
-  background: #FFFFFF;
+  background-color: #FFFFFF;
   border-radius: 16px;
   padding: 60px 20px;
   text-align: center;
@@ -105,19 +94,16 @@
   vertical-align: middle;
 }
 
-@keyframes spin {
-  100% { transform: rotate(360deg); }
-}
-
-/* ----- Form ----- */
+/* ----- Form Card & Controls ----- */
 .admin-page-editor-form {
-  background: #FFFFFF;
+  background-color: #FFFFFF;
   border-radius: 16px;
   padding: 32px;
   border: 1px solid #E2E8F0;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-  transition: all 0.3s ease;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
   max-width: 800px;
+  animation: fadeInUp 0.5s ease;
 }
 
 .admin-page-editor-form:hover {
@@ -147,15 +133,14 @@
   width: 100%;
   padding: 12px 16px;
   margin-top: 6px;
-  background: #F8FAFC;
+  background-color: #F8FAFC;
   border: 1px solid #E2E8F0;
   border-radius: 10px;
   color: #1E293B;
   font-size: 14px;
   font-family: inherit;
-  transition: all 0.3s ease;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
   outline: none;
-  box-sizing: border-box;
 }
 
 .admin-page-editor-form input::placeholder,
@@ -166,32 +151,38 @@
 .admin-page-editor-form input:focus,
 .admin-page-editor-form textarea:focus {
   border-color: #22C55E;
-  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.08);
-  background: #FFFFFF;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.12);
+  background-color: #FFFFFF;
+}
+
+.admin-page-editor-form input:focus-visible,
+.admin-page-editor-form textarea:focus-visible {
+  outline: 2px solid #22C55E;
+  outline-offset: 1px;
 }
 
 .admin-page-editor-form input:disabled,
 .admin-page-editor-form textarea:disabled {
-  opacity: 0.5;
+  opacity: 0.6;
+  background-color: #F1F5F9;
   cursor: not-allowed;
 }
 
 .admin-page-editor-form textarea {
   resize: vertical;
-  min-height: 80px;
+  min-height: 100px;
   line-height: 1.6;
 }
 
-/* ----- Section Divider ----- */
+/* ----- Form Grouping & Divider ----- */
 .admin-page-editor-form .form-section-divider {
   border: none;
   border-top: 2px solid #F1F5F9;
   margin: 24px 0;
 }
 
-/* ----- Contact Fields Group ----- */
 .admin-page-editor-form .contact-fields-group {
-  background: #F8FAFC;
+  background-color: #F8FAFC;
   border-radius: 12px;
   padding: 20px 24px;
   margin-bottom: 20px;
@@ -205,14 +196,14 @@
 .admin-page-editor-form .contact-fields-group .group-title {
   font-size: 13px;
   font-weight: 600;
-  color: #22C55E;
+  color: #16A34A;
   text-transform: uppercase;
   letter-spacing: 0.5px;
   margin-bottom: 16px;
   display: block;
 }
 
-/* ----- Save Button ----- */
+/* ----- Action Buttons ----- */
 .admin-editor-save-btn {
   display: inline-flex;
   align-items: center;
@@ -222,26 +213,33 @@
   background: linear-gradient(135deg, #22C55E, #16A34A);
   border: none;
   border-radius: 10px;
-  color: white;
+  color: #FFFFFF;
   font-size: 16px;
   font-weight: 600;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
   min-width: 180px;
 }
 
 .admin-editor-save-btn:hover:not(:disabled) {
-  transform: translateY(-3px);
-  box-shadow: 0 12px 40px rgba(34, 197, 94, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(34, 197, 94, 0.3);
 }
 
 .admin-editor-save-btn:active:not(:disabled) {
   transform: translateY(0);
 }
 
+.admin-editor-save-btn:focus-visible {
+  outline: 2px solid #16A34A;
+  outline-offset: 2px;
+}
+
 .admin-editor-save-btn:disabled {
-  opacity: 0.6;
+  opacity: 0.65;
   cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
 }
 
 .admin-editor-save-btn svg {
@@ -249,7 +247,6 @@
   height: 18px;
 }
 
-/* ----- Button Loading State ----- */
 .admin-editor-save-btn .btn-spinner {
   display: inline-block;
   width: 18px;
@@ -260,7 +257,6 @@
   animation: spin 0.8s linear infinite;
 }
 
-/* ----- Form Actions Row ----- */
 .admin-page-editor-form .form-actions {
   display: flex;
   align-items: center;
@@ -275,18 +271,16 @@
 }
 
 /* ============================================
-   RESPONSIVE DESIGN
+   RESPONSIVE DESIGN & ACCESSIBILITY FIXES
    ============================================ */
 
 @media (max-width: 992px) {
   .admin-page-editor-main {
     padding: 20px;
   }
-
   .admin-dashboard-header h1 {
     font-size: 24px;
   }
-
   .admin-page-editor-form {
     padding: 24px;
   }
@@ -296,44 +290,28 @@
   .admin-page-editor-main {
     padding: 16px;
   }
-
   .admin-dashboard-header h1 {
     font-size: 22px;
   }
-
   .admin-dashboard-header p {
     font-size: 13px;
   }
-
   .admin-page-editor-form {
     padding: 20px;
     border-radius: 12px;
   }
-
-  .admin-page-editor-form label {
-    font-size: 13px;
-  }
-
   .admin-page-editor-form input,
   .admin-page-editor-form textarea {
-    padding: 10px 14px;
-    font-size: 13px;
+    font-size: 16px; /* Prevents auto-zoom on iOS Safari */
+    padding: 11px 14px;
   }
-
   .admin-editor-save-btn {
     width: 100%;
-    justify-content: center;
     padding: 12px 24px;
     font-size: 15px;
   }
-
   .admin-page-editor-form .contact-fields-group {
     padding: 16px;
-  }
-
-  .admin-editor-message {
-    padding: 12px 16px;
-    font-size: 13px;
   }
 }
 
@@ -341,190 +319,33 @@
   .admin-page-editor-main {
     padding: 12px;
   }
-
   .admin-dashboard-header h1 {
     font-size: 18px;
   }
-
-  .admin-dashboard-header p {
-    font-size: 12px;
-  }
-
   .admin-page-editor-form {
     padding: 16px;
-    border-radius: 10px;
   }
-
   .admin-page-editor-form label {
-    font-size: 12px;
-    margin-bottom: 16px;
+    margin-bottom: 14px;
   }
-
-  .admin-page-editor-form input,
-  .admin-page-editor-form textarea {
-    padding: 8px 12px;
-    font-size: 12px;
-    border-radius: 8px;
-  }
-
-  .admin-page-editor-form textarea {
-    min-height: 60px;
-  }
-
   .admin-editor-save-btn {
-    padding: 10px 20px;
+    padding: 12px 20px;
     font-size: 14px;
     min-width: unset;
   }
-
-  .admin-editor-message {
-    padding: 10px 14px;
-    font-size: 12px;
-    border-radius: 8px;
-  }
-
-  .admin-page-editor-form .contact-fields-group {
-    padding: 12px;
-    border-radius: 8px;
-  }
-
-  .admin-page-editor-form .contact-fields-group .group-title {
-    font-size: 12px;
-  }
-
-  .admin-dashboard-card {
-    padding: 40px 16px;
-    font-size: 14px;
-  }
 }
 
 /* ============================================
-   PRINT STYLES
+   ANIMATIONS & SCROLLBAR
    ============================================ */
 
-@media print {
-  .admin-page-editor-main {
-    background: white !important;
-    padding: 20px !important;
-  }
-
-  .admin-editor-save-btn,
-  .admin-dashboard-card::before {
-    display: none !important;
-  }
-
-  .admin-page-editor-form {
-    border: 1px solid #ddd !important;
-    box-shadow: none !important;
-  }
-
-  .admin-page-editor-form input,
-  .admin-page-editor-form textarea {
-    border: 1px solid #ddd !important;
-    background: #fafafa !important;
-  }
-
-  .admin-editor-message {
-    border: 1px solid #ddd !important;
-    background: #fafafa !important;
-    color: #1E293B !important;
-  }
-
-  .admin-dashboard-header h1 {
-    color: #1E293B !important;
-  }
-
-  .admin-dashboard-header p {
-    color: #64748B !important;
-  }
+@keyframes spin {
+  100% { transform: rotate(360deg); }
 }
 
-/* ============================================
-   DARK MODE SUPPORT (Optional)
-   ============================================ */
-
-@media (prefers-color-scheme: dark) {
-  /* If you want dark mode support, uncomment this */
-  /*
-  .admin-page-editor-main {
-    background: #0F172A;
-    color: #F1F5F9;
-  }
-
-  .admin-dashboard-header h1 {
-    color: #F1F5F9;
-  }
-
-  .admin-dashboard-header p {
-    color: #94A3B8;
-  }
-
-  .admin-page-editor-form {
-    background: #1E293B;
-    border-color: rgba(255, 255, 255, 0.06);
-  }
-
-  .admin-page-editor-form label {
-    color: #F1F5F9;
-  }
-
-  .admin-page-editor-form input,
-  .admin-page-editor-form textarea {
-    background: #0F172A;
-    border-color: rgba(255, 255, 255, 0.06);
-    color: #F1F5F9;
-  }
-
-  .admin-page-editor-form input:focus,
-  .admin-page-editor-form textarea:focus {
-    background: #1E293B;
-    border-color: #22C55E;
-  }
-
-  .admin-page-editor-form .contact-fields-group {
-    background: #0F172A;
-    border-color: rgba(255, 255, 255, 0.06);
-  }
-
-  .admin-dashboard-card {
-    background: #1E293B;
-    border-color: rgba(255, 255, 255, 0.06);
-    color: #94A3B8;
-  }
-
-  .admin-editor-message {
-    background: #1E293B;
-    border-color: rgba(255, 255, 255, 0.06);
-    color: #F1F5F9;
-  }
-
-  .admin-editor-message:contains("success"),
-  .admin-editor-message:contains("updated") {
-    background: rgba(34, 197, 94, 0.1);
-    border-color: rgba(34, 197, 94, 0.2);
-    color: #34D399;
-  }
-
-  .admin-editor-message:contains("error"),
-  .admin-editor-message:contains("not") {
-    background: rgba(239, 68, 68, 0.1);
-    border-color: rgba(239, 68, 68, 0.2);
-    color: #F87171;
-  }
-
-  .admin-page-editor-form .form-actions .form-hint {
-    color: #64748B;
-  }
-  */
-}
-
-/* ============================================
-   ANIMATIONS
-   ============================================ */
-
-@keyframes fadeInUp {
+@keyframes slideIn {
   from {
-    transform: translateY(20px);
+    transform: translateY(-12px);
     opacity: 0;
   }
   to {
@@ -533,13 +354,16 @@
   }
 }
 
-.admin-page-editor-form {
-  animation: fadeInUp 0.5s ease;
+@keyframes fadeInUp {
+  from {
+    transform: translateY(16px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
 }
-
-/* ============================================
-   CUSTOM SCROLLBAR
-   ============================================ */
 
 .admin-page-editor-main::-webkit-scrollbar {
   width: 6px;
@@ -556,4 +380,23 @@
 
 .admin-page-editor-main::-webkit-scrollbar-thumb:hover {
   background: #16A34A;
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@media print {
+  .admin-page-editor-main {
+    background: white !important;
+    padding: 0 !important;
+  }
+  .admin-editor-save-btn,
+  .admin-dashboard-card::before {
+    display: none !important;
+  }
+  .admin-page-editor-form {
+    border: 1px solid #CBD5E1 !important;
+    box-shadow: none !important;
+  }
 }

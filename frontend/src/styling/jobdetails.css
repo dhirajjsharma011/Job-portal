@@ -171,29 +171,25 @@
 }
 
 /* Job Type variations - Different colors for different types */
-.jd-badge[data-type="full-time"],
-.jd-badge:contains("Full Time") {
+.jd-badge[data-type="full-time"] {
   background: linear-gradient(135deg, #d1fae5, #a7f3d0);
   color: #065f46;
   border-color: #6ee7b7;
 }
 
-.jd-badge[data-type="part-time"],
-.jd-badge:contains("Part Time") {
+.jd-badge[data-type="part-time"] {
   background: linear-gradient(135deg, #fef3c7, #fcd34d);
   color: #92400e;
   border-color: #f59e0b;
 }
 
-.jd-badge[data-type="remote"],
-.jd-badge:contains("Remote") {
+.jd-badge[data-type="remote"] {
   background: linear-gradient(135deg, #ede9fe, #c4b5fd);
   color: #5b21b6;
   border-color: #a78bfa;
 }
 
-.jd-badge[data-type="contract"],
-.jd-badge:contains("Contract") {
+.jd-badge[data-type="contract"] {
   background: linear-gradient(135deg, #fce7f3, #f9a8d4);
   color: #831843;
   border-color: #f472b6;
