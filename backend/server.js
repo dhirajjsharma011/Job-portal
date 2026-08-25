@@ -6,8 +6,8 @@ const cors = require('cors')
 
 app.use(cors())
 
-console.log(process.env.EMAIL);
-console.log(process.env.EMAIL_PASS);
+// console.log(process.env.EMAIL);
+// console.log(process.env.EMAIL_PASS);
 
 app.use(express.json({ limit: '100mb' }));
 app.use(express.urlencoded({ limit: '50mb', extended: true }));
