@@ -15,4 +15,8 @@ app.use(express.urlencoded({ limit: '50mb', extended: true }));
 dbconnection()
 app.use('/api', require('./routes/AuthRoute'))
 
-app.listen(1111, () => console.log("server is ready"))
+const PORT = process.env.PORT || 1111;
+
+app.listen(PORT, () => {
+  console.log(`Server is running on port ${PORT}`);
+});
