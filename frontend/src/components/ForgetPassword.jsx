@@ -11,7 +11,7 @@ export default function ForgotPassword() {
 
     try {
       const res = await axios.post(
-        "http://localhost:1111/api/forgot-password",
+        "https://job-service-f590.onrender.com/api/forgot-password",
         { email }
       );
 

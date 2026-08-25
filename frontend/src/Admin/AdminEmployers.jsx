@@ -9,7 +9,7 @@ const AdminEmployers = () => {
   const navigate = useNavigate();
 
 
-  const API_URL = "http://localhost:1111/api";
+  const API_URL = "https://job-service-f590.onrender.com/api";
 
 
   const fetchEmployers = async () => {

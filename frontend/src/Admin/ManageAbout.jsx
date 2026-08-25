@@ -10,7 +10,7 @@ const ManageAbout= () => {
   useEffect(() => {
     const fetchAboutData = async () => {
       try {
-        const res = await axios.get("http://localhost:1111/api/aboutus");
+        const res = await axios.get("https://job-service-f590.onrender.com/api/aboutus");
         if (res.data) {
           setAbout({
             title: res.data.title || "",
@@ -35,7 +35,7 @@ const ManageAbout= () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      const response = await axios.put("http://localhost:1111/api/aboutus/update", about);
+      const response = await axios.put("https://job-service-f590.onrender.com/api/aboutus/update", about);
       if (response.status === 200) {
         showAlert("About Us section updated successfully! ", "success");
       }

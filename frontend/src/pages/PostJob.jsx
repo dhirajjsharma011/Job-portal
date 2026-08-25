@@ -37,7 +37,7 @@ const PostJob = () => {
 
     try {
       // ✅ /postjob endpoint use kar rahe hain
-      const response = await axios.post("http://localhost:1111/api/postjob", formData);
+      const response = await axios.post("https://job-service-f590.onrender.com/api/postjob", formData);
       
       if (response.status === 201 || response.status === 200) {
         setMessage({ type: "success", text: "Job Posted Successfully!" });

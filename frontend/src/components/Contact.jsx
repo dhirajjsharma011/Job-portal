@@ -15,7 +15,7 @@ const ContactUs = () => {
   const fetchContactData = async () => {
     try {
       const response = await axios.get(
-        "http://localhost:1111/api/site-content/contact"
+        "https://job-service-f590.onrender.com/api/site-content/contact"
       );
 
       if (response.data.success) {

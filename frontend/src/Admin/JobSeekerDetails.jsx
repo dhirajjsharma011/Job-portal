@@ -19,7 +19,7 @@ const JobSeekerDetails = () => {
     resume: ""
   });
 
-  const API_URL = "http://localhost:1111/api";
+  const API_URL = "https://job-service-f590.onrender.com/api";
 
   const fetchJobSeekerDetails = async () => {
     try {

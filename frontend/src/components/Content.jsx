@@ -30,7 +30,7 @@ export default function Content() {
   useEffect(() => {
     const fetchJobs = async () => {
       try {
-        const res = await fetch("http://localhost:1111/api/jobs");
+        const res = await fetch("https://job-service-f590.onrender.com/api/jobs");
         const data = await res.json();
         setJobs(data.jobs || []);
         setFilteredJobs(data.jobs || []);

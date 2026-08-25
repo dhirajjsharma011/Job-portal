@@ -115,7 +115,7 @@ const ManageAccount = () => {
 
       if (userId) {
         const res = await axios.put(
-          `http://localhost:1111/api/update-jobregister/${userId}`,
+          `https://job-service-f590.onrender.com/api/update-jobregister/${userId}`,
           payload
         );
 

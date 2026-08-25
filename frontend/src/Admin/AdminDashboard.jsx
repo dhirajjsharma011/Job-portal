@@ -99,7 +99,7 @@ const AdminDashboard = () => {
   const fetchDashboard = useCallback(async () => {
     try {
       setRefreshing(true);
-      const res = await axios.get('http://localhost:1111/api/dashboard');
+      const res = await axios.get('https://job-service-f590.onrender.com/api/dashboard');
       setDashboard({
         counts: res.data.counts || { employers: 0, jobs: 0, categories: 0, applications: 0 },
         users: res.data.users || [],
@@ -197,7 +197,7 @@ const AdminDashboard = () => {
     if (!window.confirm(`Are you sure you want to delete this ${type}?`)) return;
     
     try {
-      await axios.delete(`http://localhost:1111/api/${type}/${id}`);
+      await axios.delete(`https://job-service-f590.onrender.com/api/${type}/${id}`);
       showNotification(`${type} deleted successfully!`, 'success');
       fetchDashboard(); // Refresh data
     } catch (err) {

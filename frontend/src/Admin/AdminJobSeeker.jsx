@@ -11,7 +11,7 @@ const AdminJobSeekers = () => {
   useEffect(() => {
     const fetchJobSeekers = async () => {
       try {
-        const res = await axios.get("http://localhost:1111/api/get-jobseekers");
+        const res = await axios.get("https://job-service-f590.onrender.com/api/get-jobseekers");
         // Tumhare backend format { success: true, jobseekers: [...] } ke mutabik res.data.jobseekers liya hai
         setJobseekers(res.data.jobseekers || []); 
       } catch (err) {

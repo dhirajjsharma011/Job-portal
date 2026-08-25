@@ -30,7 +30,7 @@ const AdminmanageC = () => {
   const fetchCategories = async () => {
     try {
       setLoading(true);
-      const res = await axios.get("http://localhost:1111/api/all-categories");
+      const res = await axios.get("https://job-service-f590.onrender.com/api/all-categories");
       if (res.data.success) {
         setCategoriesList(res.data.categories);
       }
@@ -53,7 +53,7 @@ const AdminmanageC = () => {
     }
 
     try {
-      const res = await axios.delete(`http://localhost:1111/api/delete-category/${id}`);
+      const res = await axios.delete(`https://job-service-f590.onrender.com/api/delete-category/${id}`);
       if (res.data.success) {
         showNotification(`"${name}" deleted successfully! 🗑️`, "success");
         fetchCategories();
@@ -86,7 +86,7 @@ const AdminmanageC = () => {
     }
 
     try {
-      const res = await axios.put(`http://localhost:1111/api/update-category/${id}`, {
+      const res = await axios.put(`https://job-service-f590.onrender.com/api/update-category/${id}`, {
         name: editName.trim(),
         description: editDescription.trim(),
       });

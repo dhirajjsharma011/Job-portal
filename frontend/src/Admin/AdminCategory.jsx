@@ -19,7 +19,7 @@ const AdminCategory = () => {
   const fetchCategories = async () => {
     try {
       setLoading(true);
-      const res = await axios.get("http://localhost:1111/api/all-categories");
+      const res = await axios.get("https://job-service-f590.onrender.com/api/all-categories");
       if (res.data.success) {
         setCategories(res.data.categories);
       }
@@ -44,7 +44,7 @@ const AdminCategory = () => {
     }
 
     try {
-      const res = await axios.post("http://localhost:1111/api/create-category", {
+      const res = await axios.post("https://job-service-f590.onrender.com/api/create-category", {
         name: categoryName.trim(),
         description: description.trim(),
       });

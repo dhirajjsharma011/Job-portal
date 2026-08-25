@@ -25,7 +25,7 @@ const Adminlog = () => {
 
     try {
 
-      const res = await fetch('http://localhost:1111/api/admin-login', {
+      const res = await fetch('https://job-service-f590.onrender.com/api/admin-login', {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
